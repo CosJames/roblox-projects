@@ -1,0 +1,1143 @@
+[
+ {
+  "command": "file.new",
+  "params": {
+   "name": "quest-food",
+   "width": 64,
+   "height": 64,
+   "units": "Pixels",
+   "backgroundContents": "transparent",
+   "colorMode": "rgb"
+  }
+ },
+ {
+  "command": "shape.ellipse",
+  "params": {
+   "x": 14,
+   "y": 53,
+   "width": 36,
+   "height": 8
+  }
+ },
+ {
+  "command": "paint.setFill",
+  "params": {
+   "ids": [
+    "$1.id"
+   ],
+   "gradient": {
+    "kind": "radial",
+    "stops": [
+     {
+      "offset": 0,
+      "color": "#3A2212",
+      "opacity": 0.45
+     },
+     {
+      "offset": 0.55,
+      "color": "#3A2212",
+      "opacity": 0.22
+     },
+     {
+      "offset": 1,
+      "color": "#3A2212",
+      "opacity": 0
+     }
+    ],
+    "aspect": 22
+   }
+  }
+ },
+ {
+  "command": "paint.setStroke",
+  "params": {
+   "ids": [
+    "$1.id"
+   ],
+   "none": true
+  }
+ },
+ {
+  "command": "path.create",
+  "params": {
+   "d": "M25 22 C21 18 28 16 24 11",
+   "closed": false
+  }
+ },
+ {
+  "command": "paint.setFill",
+  "params": {
+   "ids": [
+    "$4.id"
+   ],
+   "none": true
+  }
+ },
+ {
+  "command": "stroke.set",
+  "params": {
+   "ids": [
+    "$4.id"
+   ],
+   "weight": 3,
+   "cap": "round",
+   "join": "round",
+   "align": "center"
+  }
+ },
+ {
+  "command": "paint.setStroke",
+  "params": {
+   "ids": [
+    "$4.id"
+   ],
+   "color": "#FFFFFF"
+  }
+ },
+ {
+  "command": "transparency.set",
+  "params": {
+   "ids": [
+    "$4.id"
+   ],
+   "opacity": 80,
+   "target": "object"
+  }
+ },
+ {
+  "command": "path.create",
+  "params": {
+   "d": "M40 20 C36 16 43 14 39 9",
+   "closed": false
+  }
+ },
+ {
+  "command": "paint.setFill",
+  "params": {
+   "ids": [
+    "$9.id"
+   ],
+   "none": true
+  }
+ },
+ {
+  "command": "stroke.set",
+  "params": {
+   "ids": [
+    "$9.id"
+   ],
+   "weight": 2.6,
+   "cap": "round",
+   "join": "round",
+   "align": "center"
+  }
+ },
+ {
+  "command": "paint.setStroke",
+  "params": {
+   "ids": [
+    "$9.id"
+   ],
+   "color": "#FFFFFF"
+  }
+ },
+ {
+  "command": "transparency.set",
+  "params": {
+   "ids": [
+    "$9.id"
+   ],
+   "opacity": 68,
+   "target": "object"
+  }
+ },
+ {
+  "command": "shape.ellipse",
+  "params": {
+   "x": 15,
+   "y": 46.4,
+   "width": 34,
+   "height": 9.2
+  }
+ },
+ {
+  "command": "paint.setFill",
+  "params": {
+   "ids": [
+    "$14.id"
+   ],
+   "color": "#5F3B19"
+  }
+ },
+ {
+  "command": "paint.setStroke",
+  "params": {
+   "ids": [
+    "$14.id"
+   ],
+   "none": true
+  }
+ },
+ {
+  "command": "stroke.set",
+  "params": {
+   "ids": [
+    "$14.id"
+   ],
+   "weight": 1.1,
+   "cap": "round",
+   "join": "round",
+   "align": "center"
+  }
+ },
+ {
+  "command": "paint.setStroke",
+  "params": {
+   "ids": [
+    "$14.id"
+   ],
+   "color": "#6F451B"
+  }
+ },
+ {
+  "command": "shape.rectangle",
+  "params": {
+   "x": 15,
+   "y": 38,
+   "width": 34,
+   "height": 13,
+   "radius": 0
+  }
+ },
+ {
+  "command": "paint.setFill",
+  "params": {
+   "ids": [
+    "$19.id"
+   ],
+   "gradient": {
+    "kind": "linear",
+    "stops": [
+     {
+      "offset": 0,
+      "color": "#d6b799"
+     },
+     {
+      "offset": 0.3333333333333333,
+      "color": "#DBA76A"
+     },
+     {
+      "offset": 0.6666666666666666,
+      "color": "#B57C45"
+     },
+     {
+      "offset": 1,
+      "color": "#996739"
+     }
+    ],
+    "start": [
+     15,
+     44.5
+    ],
+    "end": [
+     49,
+     44.5
+    ]
+   }
+  }
+ },
+ {
+  "command": "paint.setStroke",
+  "params": {
+   "ids": [
+    "$19.id"
+   ],
+   "none": true
+  }
+ },
+ {
+  "command": "stroke.set",
+  "params": {
+   "ids": [
+    "$19.id"
+   ],
+   "weight": 1.1,
+   "cap": "round",
+   "join": "round",
+   "align": "center"
+  }
+ },
+ {
+  "command": "paint.setStroke",
+  "params": {
+   "ids": [
+    "$19.id"
+   ],
+   "color": "#6F451B"
+  }
+ },
+ {
+  "command": "shape.ellipse",
+  "params": {
+   "x": 15,
+   "y": 33.4,
+   "width": 34,
+   "height": 9.2
+  }
+ },
+ {
+  "command": "paint.setFill",
+  "params": {
+   "ids": [
+    "$24.id"
+   ],
+   "gradient": {
+    "kind": "linear",
+    "stops": [
+     {
+      "offset": 0,
+      "color": "#e9caa6"
+     },
+     {
+      "offset": 0.5,
+      "color": "#DBA76A"
+     },
+     {
+      "offset": 1,
+      "color": "#ae7742"
+     }
+    ],
+    "start": [
+     15,
+     38
+    ],
+    "end": [
+     49,
+     38
+    ]
+   }
+  }
+ },
+ {
+  "command": "paint.setStroke",
+  "params": {
+   "ids": [
+    "$24.id"
+   ],
+   "none": true
+  }
+ },
+ {
+  "command": "stroke.set",
+  "params": {
+   "ids": [
+    "$24.id"
+   ],
+   "weight": 1.1,
+   "cap": "round",
+   "join": "round",
+   "align": "center"
+  }
+ },
+ {
+  "command": "paint.setStroke",
+  "params": {
+   "ids": [
+    "$24.id"
+   ],
+   "color": "#6F451B"
+  }
+ },
+ {
+  "command": "path.create",
+  "params": {
+   "d": "M22 41 L21.4 51 M32 41 L32 52.6 M42 41 L42.6 51",
+   "closed": true
+  }
+ },
+ {
+  "command": "paint.setFill",
+  "params": {
+   "ids": [
+    "$29.id"
+   ],
+   "none": true
+  }
+ },
+ {
+  "command": "stroke.set",
+  "params": {
+   "ids": [
+    "$29.id"
+   ],
+   "weight": 1.6,
+   "cap": "round",
+   "join": "round",
+   "align": "center"
+  }
+ },
+ {
+  "command": "paint.setStroke",
+  "params": {
+   "ids": [
+    "$29.id"
+   ],
+   "color": "#7A4E24"
+  }
+ },
+ {
+  "command": "transparency.set",
+  "params": {
+   "ids": [
+    "$29.id"
+   ],
+   "opacity": 70,
+   "target": "object"
+  }
+ },
+ {
+  "command": "path.create",
+  "params": {
+   "d": "M15 44.5 A17 4.6 0 0 0 49 44.5 L49 47 A17 4.6 0 0 1 15 47 Z",
+   "closed": true
+  }
+ },
+ {
+  "command": "paint.setFill",
+  "params": {
+   "ids": [
+    "$34.id"
+   ],
+   "gradient": {
+    "kind": "linear",
+    "stops": [
+     {
+      "offset": 0,
+      "color": "#5F3B19"
+     },
+     {
+      "offset": 0.5,
+      "color": "#7A4E24"
+     },
+     {
+      "offset": 1,
+      "color": "#5F3B19"
+     }
+    ],
+    "start": [
+     15,
+     46
+    ],
+    "end": [
+     49,
+     46
+    ]
+   }
+  }
+ },
+ {
+  "command": "paint.setStroke",
+  "params": {
+   "ids": [
+    "$34.id"
+   ],
+   "none": true
+  }
+ },
+ {
+  "command": "transparency.set",
+  "params": {
+   "ids": [
+    "$34.id"
+   ],
+   "opacity": 75,
+   "target": "object"
+  }
+ },
+ {
+  "command": "shape.ellipse",
+  "params": {
+   "x": 17,
+   "y": 34.400000000000006,
+   "width": 30,
+   "height": 7.6
+  }
+ },
+ {
+  "command": "paint.setFill",
+  "params": {
+   "ids": [
+    "$38.id"
+   ],
+   "gradient": {
+    "kind": "linear",
+    "stops": [
+     {
+      "offset": 0,
+      "color": "#6B4423"
+     },
+     {
+      "offset": 1,
+      "color": "#4A2E12"
+     }
+    ],
+    "start": [
+     32,
+     34.4
+    ],
+    "end": [
+     32,
+     42
+    ]
+   }
+  }
+ },
+ {
+  "command": "paint.setStroke",
+  "params": {
+   "ids": [
+    "$38.id"
+   ],
+   "none": true
+  }
+ },
+ {
+  "command": "stroke.set",
+  "params": {
+   "ids": [
+    "$38.id"
+   ],
+   "weight": 0.9,
+   "cap": "round",
+   "join": "round",
+   "align": "center"
+  }
+ },
+ {
+  "command": "paint.setStroke",
+  "params": {
+   "ids": [
+    "$38.id"
+   ],
+   "color": "#4A2E12"
+  }
+ },
+ {
+  "command": "shape.ellipse",
+  "params": {
+   "x": 24.6,
+   "y": 29,
+   "width": 14.8,
+   "height": 13.2
+  }
+ },
+ {
+  "command": "paint.setFill",
+  "params": {
+   "ids": [
+    "$43.id"
+   ],
+   "gradient": {
+    "kind": "radial",
+    "stops": [
+     {
+      "offset": 0,
+      "color": "#FFFCF2"
+     },
+     {
+      "offset": 0.55,
+      "color": "#F6E3BC"
+     },
+     {
+      "offset": 1,
+      "color": "#D9BC8B"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "command": "paint.setStroke",
+  "params": {
+   "ids": [
+    "$43.id"
+   ],
+   "none": true
+  }
+ },
+ {
+  "command": "stroke.set",
+  "params": {
+   "ids": [
+    "$43.id"
+   ],
+   "weight": 1,
+   "cap": "round",
+   "join": "round",
+   "align": "center"
+  }
+ },
+ {
+  "command": "paint.setStroke",
+  "params": {
+   "ids": [
+    "$43.id"
+   ],
+   "color": "#C0A06D"
+  }
+ },
+ {
+  "command": "path.create",
+  "params": {
+   "d": "M28.6 30.6 C28 34.6 28.4 38.6 29 41",
+   "closed": false
+  }
+ },
+ {
+  "command": "path.create",
+  "params": {
+   "d": "M35.4 30.6 C36 34.6 35.6 38.6 35 41",
+   "closed": false
+  }
+ },
+ {
+  "command": "paint.setFill",
+  "params": {
+   "ids": [
+    "$48.id",
+    "$49.id"
+   ],
+   "none": true
+  }
+ },
+ {
+  "command": "stroke.set",
+  "params": {
+   "ids": [
+    "$48.id",
+    "$49.id"
+   ],
+   "weight": 1.1,
+   "cap": "round",
+   "join": "round",
+   "align": "center"
+  }
+ },
+ {
+  "command": "paint.setStroke",
+  "params": {
+   "ids": [
+    "$48.id",
+    "$49.id"
+   ],
+   "color": "#CBB07E"
+  }
+ },
+ {
+  "command": "transparency.set",
+  "params": {
+   "ids": [
+    "$48.id",
+    "$49.id"
+   ],
+   "opacity": 85,
+   "target": "object"
+  }
+ },
+ {
+  "command": "shape.ellipse",
+  "params": {
+   "x": 26.819999999999997,
+   "y": 30.715999999999998,
+   "width": 5.328,
+   "height": 3.9599999999999995
+  }
+ },
+ {
+  "command": "paint.setFill",
+  "params": {
+   "ids": [
+    "$54.id"
+   ],
+   "gradient": {
+    "kind": "radial",
+    "stops": [
+     {
+      "offset": 0,
+      "color": "#FFFFFF",
+      "opacity": 0.75
+     },
+     {
+      "offset": 1,
+      "color": "#FFFFFF",
+      "opacity": 0
+     }
+    ],
+    "aspect": 74
+   }
+  }
+ },
+ {
+  "command": "paint.setStroke",
+  "params": {
+   "ids": [
+    "$54.id"
+   ],
+   "none": true
+  }
+ },
+ {
+  "command": "shape.ellipse",
+  "params": {
+   "x": 15.8,
+   "y": 31.000000000000004,
+   "width": 13.6,
+   "height": 12.4
+  }
+ },
+ {
+  "command": "paint.setFill",
+  "params": {
+   "ids": [
+    "$57.id"
+   ],
+   "gradient": {
+    "kind": "radial",
+    "stops": [
+     {
+      "offset": 0,
+      "color": "#FFFCF2"
+     },
+     {
+      "offset": 0.55,
+      "color": "#F6E3BC"
+     },
+     {
+      "offset": 1,
+      "color": "#D9BC8B"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "command": "paint.setStroke",
+  "params": {
+   "ids": [
+    "$57.id"
+   ],
+   "none": true
+  }
+ },
+ {
+  "command": "stroke.set",
+  "params": {
+   "ids": [
+    "$57.id"
+   ],
+   "weight": 1,
+   "cap": "round",
+   "join": "round",
+   "align": "center"
+  }
+ },
+ {
+  "command": "paint.setStroke",
+  "params": {
+   "ids": [
+    "$57.id"
+   ],
+   "color": "#C0A06D"
+  }
+ },
+ {
+  "command": "path.create",
+  "params": {
+   "d": "M19.200000000000003 32.2 C18.6 36.2 19 40.2 19.6 42.6",
+   "closed": false
+  }
+ },
+ {
+  "command": "path.create",
+  "params": {
+   "d": "M26 32.2 C26.6 36.2 26.200000000000003 40.2 25.6 42.6",
+   "closed": false
+  }
+ },
+ {
+  "command": "paint.setFill",
+  "params": {
+   "ids": [
+    "$62.id",
+    "$63.id"
+   ],
+   "none": true
+  }
+ },
+ {
+  "command": "stroke.set",
+  "params": {
+   "ids": [
+    "$62.id",
+    "$63.id"
+   ],
+   "weight": 1.1,
+   "cap": "round",
+   "join": "round",
+   "align": "center"
+  }
+ },
+ {
+  "command": "paint.setStroke",
+  "params": {
+   "ids": [
+    "$62.id",
+    "$63.id"
+   ],
+   "color": "#CBB07E"
+  }
+ },
+ {
+  "command": "transparency.set",
+  "params": {
+   "ids": [
+    "$62.id",
+    "$63.id"
+   ],
+   "opacity": 85,
+   "target": "object"
+  }
+ },
+ {
+  "command": "shape.ellipse",
+  "params": {
+   "x": 17.84,
+   "y": 32.612,
+   "width": 4.896,
+   "height": 3.7199999999999998
+  }
+ },
+ {
+  "command": "paint.setFill",
+  "params": {
+   "ids": [
+    "$68.id"
+   ],
+   "gradient": {
+    "kind": "radial",
+    "stops": [
+     {
+      "offset": 0,
+      "color": "#FFFFFF",
+      "opacity": 0.75
+     },
+     {
+      "offset": 1,
+      "color": "#FFFFFF",
+      "opacity": 0
+     }
+    ],
+    "aspect": 76
+   }
+  }
+ },
+ {
+  "command": "paint.setStroke",
+  "params": {
+   "ids": [
+    "$68.id"
+   ],
+   "none": true
+  }
+ },
+ {
+  "command": "shape.ellipse",
+  "params": {
+   "x": 34.6,
+   "y": 31.000000000000004,
+   "width": 13.6,
+   "height": 12.4
+  }
+ },
+ {
+  "command": "paint.setFill",
+  "params": {
+   "ids": [
+    "$71.id"
+   ],
+   "gradient": {
+    "kind": "radial",
+    "stops": [
+     {
+      "offset": 0,
+      "color": "#FFFCF2"
+     },
+     {
+      "offset": 0.55,
+      "color": "#F6E3BC"
+     },
+     {
+      "offset": 1,
+      "color": "#D9BC8B"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "command": "paint.setStroke",
+  "params": {
+   "ids": [
+    "$71.id"
+   ],
+   "none": true
+  }
+ },
+ {
+  "command": "stroke.set",
+  "params": {
+   "ids": [
+    "$71.id"
+   ],
+   "weight": 1,
+   "cap": "round",
+   "join": "round",
+   "align": "center"
+  }
+ },
+ {
+  "command": "paint.setStroke",
+  "params": {
+   "ids": [
+    "$71.id"
+   ],
+   "color": "#C0A06D"
+  }
+ },
+ {
+  "command": "path.create",
+  "params": {
+   "d": "M38 32.2 C37.4 36.2 37.8 40.2 38.4 42.6",
+   "closed": false
+  }
+ },
+ {
+  "command": "path.create",
+  "params": {
+   "d": "M44.8 32.2 C45.4 36.2 45 40.2 44.4 42.6",
+   "closed": false
+  }
+ },
+ {
+  "command": "paint.setFill",
+  "params": {
+   "ids": [
+    "$76.id",
+    "$77.id"
+   ],
+   "none": true
+  }
+ },
+ {
+  "command": "stroke.set",
+  "params": {
+   "ids": [
+    "$76.id",
+    "$77.id"
+   ],
+   "weight": 1.1,
+   "cap": "round",
+   "join": "round",
+   "align": "center"
+  }
+ },
+ {
+  "command": "paint.setStroke",
+  "params": {
+   "ids": [
+    "$76.id",
+    "$77.id"
+   ],
+   "color": "#CBB07E"
+  }
+ },
+ {
+  "command": "transparency.set",
+  "params": {
+   "ids": [
+    "$76.id",
+    "$77.id"
+   ],
+   "opacity": 85,
+   "target": "object"
+  }
+ },
+ {
+  "command": "shape.ellipse",
+  "params": {
+   "x": 36.64,
+   "y": 32.612,
+   "width": 4.896,
+   "height": 3.7199999999999998
+  }
+ },
+ {
+  "command": "paint.setFill",
+  "params": {
+   "ids": [
+    "$82.id"
+   ],
+   "gradient": {
+    "kind": "radial",
+    "stops": [
+     {
+      "offset": 0,
+      "color": "#FFFFFF",
+      "opacity": 0.75
+     },
+     {
+      "offset": 1,
+      "color": "#FFFFFF",
+      "opacity": 0
+     }
+    ],
+    "aspect": 76
+   }
+  }
+ },
+ {
+  "command": "paint.setStroke",
+  "params": {
+   "ids": [
+    "$82.id"
+   ],
+   "none": true
+  }
+ },
+ {
+  "command": "path.create",
+  "params": {
+   "d": "M15 38.2 A17 4.6 0 0 0 49 38.2",
+   "closed": true
+  }
+ },
+ {
+  "command": "paint.setFill",
+  "params": {
+   "ids": [
+    "$85.id"
+   ],
+   "none": true
+  }
+ },
+ {
+  "command": "stroke.set",
+  "params": {
+   "ids": [
+    "$85.id"
+   ],
+   "weight": 1.8,
+   "cap": "round",
+   "join": "round",
+   "align": "center"
+  }
+ },
+ {
+  "command": "paint.setStroke",
+  "params": {
+   "ids": [
+    "$85.id"
+   ],
+   "color": "#F2D9A8"
+  }
+ },
+ {
+  "command": "transparency.set",
+  "params": {
+   "ids": [
+    "$85.id"
+   ],
+   "opacity": 85,
+   "target": "object"
+  }
+ },
+ {
+  "command": "path.create",
+  "params": {
+   "d": "M15 38.4 A17 4.6 0 0 0 49 38.4",
+   "closed": true
+  }
+ },
+ {
+  "command": "paint.setFill",
+  "params": {
+   "ids": [
+    "$90.id"
+   ],
+   "none": true
+  }
+ },
+ {
+  "command": "stroke.set",
+  "params": {
+   "ids": [
+    "$90.id"
+   ],
+   "weight": 0.9,
+   "cap": "round",
+   "join": "round",
+   "align": "center"
+  }
+ },
+ {
+  "command": "paint.setStroke",
+  "params": {
+   "ids": [
+    "$90.id"
+   ],
+   "color": "#6F451B"
+  }
+ },
+ {
+  "command": "transparency.set",
+  "params": {
+   "ids": [
+    "$90.id"
+   ],
+   "opacity": 55,
+   "target": "object"
+  }
+ },
+ {
+  "command": "file.save",
+  "params": {
+   "path": "C:/Users/James Cos/.t3/projects/roblox/projects/roblox/assets/quest-icons-3d/quest-food.vectorcraft",
+   "format": "vectorcraft"
+  }
+ },
+ {
+  "command": "file.export",
+  "params": {
+   "path": "C:/Users/James Cos/.t3/projects/roblox/projects/roblox/assets/quest-icons-3d/quest-food.svg",
+   "format": "svg"
+  }
+ },
+ {
+  "command": "file.export",
+  "params": {
+   "path": "C:/Users/James Cos/AppData/Local/Temp/opencode/quest-icons-3d/quest-food.png",
+   "format": "png",
+   "scale": 8,
+   "background": "transparent"
+  }
+ },
+ {
+  "command": "file.export",
+  "params": {
+   "path": "C:/Users/James Cos/.t3/projects/roblox/projects/roblox/assets/quest-icons-3d/quest-food.png",
+   "format": "png",
+   "scale": 8,
+   "background": "transparent"
+  }
+ }
+]

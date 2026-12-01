@@ -1,0 +1,323 @@
+[
+ {
+  "command": "file.new",
+  "params": {
+   "name": "quest 3d preview",
+   "width": 512,
+   "height": 180,
+   "units": "Pixels",
+   "backgroundContents": "transparent",
+   "colorMode": "rgb"
+  }
+ },
+ {
+  "command": "shape.rectangle",
+  "params": {
+   "x": 8,
+   "y": 8,
+   "width": 40,
+   "height": 40,
+   "radius": 8
+  }
+ },
+ {
+  "command": "paint.setFill",
+  "params": {
+   "ids": [
+    "$1.id"
+   ],
+   "color": "#F3DCB0"
+  }
+ },
+ {
+  "command": "file.place",
+  "params": {
+   "path": "C:/Users/James Cos/.t3/projects/roblox/projects/roblox/assets/quest-icons-3d/quest-food.png",
+   "rect": [
+    4,
+    4,
+    48,
+    48
+   ]
+  }
+ },
+ {
+  "command": "shape.rectangle",
+  "params": {
+   "x": 76,
+   "y": 8,
+   "width": 40,
+   "height": 40,
+   "radius": 8
+  }
+ },
+ {
+  "command": "paint.setFill",
+  "params": {
+   "ids": [
+    "$4.id"
+   ],
+   "color": "#F3DCB0"
+  }
+ },
+ {
+  "command": "file.place",
+  "params": {
+   "path": "C:/Users/James Cos/.t3/projects/roblox/projects/roblox/assets/quest-icons-3d/quest-card.png",
+   "rect": [
+    72,
+    4,
+    48,
+    48
+   ]
+  }
+ },
+ {
+  "command": "shape.rectangle",
+  "params": {
+   "x": 144,
+   "y": 8,
+   "width": 40,
+   "height": 40,
+   "radius": 8
+  }
+ },
+ {
+  "command": "paint.setFill",
+  "params": {
+   "ids": [
+    "$7.id"
+   ],
+   "color": "#F3DCB0"
+  }
+ },
+ {
+  "command": "file.place",
+  "params": {
+   "path": "C:/Users/James Cos/.t3/projects/roblox/projects/roblox/assets/quest-icons-3d/quest-mop.png",
+   "rect": [
+    140,
+    4,
+    48,
+    48
+   ]
+  }
+ },
+ {
+  "command": "shape.rectangle",
+  "params": {
+   "x": 212,
+   "y": 8,
+   "width": 40,
+   "height": 40,
+   "radius": 8
+  }
+ },
+ {
+  "command": "paint.setFill",
+  "params": {
+   "ids": [
+    "$10.id"
+   ],
+   "color": "#F3DCB0"
+  }
+ },
+ {
+  "command": "file.place",
+  "params": {
+   "path": "C:/Users/James Cos/.t3/projects/roblox/projects/roblox/assets/quest-icons-3d/quest-till.png",
+   "rect": [
+    208,
+    4,
+    48,
+    48
+   ]
+  }
+ },
+ {
+  "command": "shape.rectangle",
+  "params": {
+   "x": 280,
+   "y": 8,
+   "width": 40,
+   "height": 40,
+   "radius": 8
+  }
+ },
+ {
+  "command": "paint.setFill",
+  "params": {
+   "ids": [
+    "$13.id"
+   ],
+   "color": "#F3DCB0"
+  }
+ },
+ {
+  "command": "file.place",
+  "params": {
+   "path": "C:/Users/James Cos/.t3/projects/roblox/projects/roblox/assets/quest-icons-3d/quest-catch.png",
+   "rect": [
+    276,
+    4,
+    48,
+    48
+   ]
+  }
+ },
+ {
+  "command": "shape.rectangle",
+  "params": {
+   "x": 348,
+   "y": 8,
+   "width": 40,
+   "height": 40,
+   "radius": 8
+  }
+ },
+ {
+  "command": "paint.setFill",
+  "params": {
+   "ids": [
+    "$16.id"
+   ],
+   "color": "#F3DCB0"
+  }
+ },
+ {
+  "command": "file.place",
+  "params": {
+   "path": "C:/Users/James Cos/.t3/projects/roblox/projects/roblox/assets/quest-icons-3d/quest-npc.png",
+   "rect": [
+    344,
+    4,
+    48,
+    48
+   ]
+  }
+ },
+ {
+  "command": "shape.rectangle",
+  "params": {
+   "x": 416,
+   "y": 8,
+   "width": 40,
+   "height": 40,
+   "radius": 8
+  }
+ },
+ {
+  "command": "paint.setFill",
+  "params": {
+   "ids": [
+    "$19.id"
+   ],
+   "color": "#F3DCB0"
+  }
+ },
+ {
+  "command": "file.place",
+  "params": {
+   "path": "C:/Users/James Cos/.t3/projects/roblox/projects/roblox/assets/quest-icons-3d/quest-box.png",
+   "rect": [
+    412,
+    4,
+    48,
+    48
+   ]
+  }
+ },
+ {
+  "command": "file.place",
+  "params": {
+   "path": "C:/Users/James Cos/.t3/projects/roblox/projects/roblox/assets/quest-icons-3d/quest-food.png",
+   "rect": [
+    4,
+    66,
+    64,
+    64
+   ]
+  }
+ },
+ {
+  "command": "file.place",
+  "params": {
+   "path": "C:/Users/James Cos/.t3/projects/roblox/projects/roblox/assets/quest-icons-3d/quest-card.png",
+   "rect": [
+    76,
+    66,
+    64,
+    64
+   ]
+  }
+ },
+ {
+  "command": "file.place",
+  "params": {
+   "path": "C:/Users/James Cos/.t3/projects/roblox/projects/roblox/assets/quest-icons-3d/quest-mop.png",
+   "rect": [
+    148,
+    66,
+    64,
+    64
+   ]
+  }
+ },
+ {
+  "command": "file.place",
+  "params": {
+   "path": "C:/Users/James Cos/.t3/projects/roblox/projects/roblox/assets/quest-icons-3d/quest-till.png",
+   "rect": [
+    220,
+    66,
+    64,
+    64
+   ]
+  }
+ },
+ {
+  "command": "file.place",
+  "params": {
+   "path": "C:/Users/James Cos/.t3/projects/roblox/projects/roblox/assets/quest-icons-3d/quest-catch.png",
+   "rect": [
+    292,
+    66,
+    64,
+    64
+   ]
+  }
+ },
+ {
+  "command": "file.place",
+  "params": {
+   "path": "C:/Users/James Cos/.t3/projects/roblox/projects/roblox/assets/quest-icons-3d/quest-npc.png",
+   "rect": [
+    364,
+    66,
+    64,
+    64
+   ]
+  }
+ },
+ {
+  "command": "file.place",
+  "params": {
+   "path": "C:/Users/James Cos/.t3/projects/roblox/projects/roblox/assets/quest-icons-3d/quest-box.png",
+   "rect": [
+    436,
+    66,
+    64,
+    64
+   ]
+  }
+ },
+ {
+  "command": "file.export",
+  "params": {
+   "path": "C:/Users/James Cos/.t3/projects/roblox/projects/roblox/assets/quest-icons-3d/quest-3d-preview.png",
+   "format": "png",
+   "scale": 3,
+   "background": "transparent"
+  }
+ }
+]
