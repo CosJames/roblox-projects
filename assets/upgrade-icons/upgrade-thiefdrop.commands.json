@@ -1,0 +1,581 @@
+[
+ {
+  "command": "file.new",
+  "params": {
+   "name": "upgrade-thiefdrop",
+   "width": 64,
+   "height": 64,
+   "units": "Pixels",
+   "backgroundContents": "transparent",
+   "colorMode": "rgb"
+  }
+ },
+ {
+  "command": "shape.ellipse",
+  "params": {
+   "x": 13,
+   "y": 53.5,
+   "width": 38,
+   "height": 8
+  }
+ },
+ {
+  "command": "paint.setFill",
+  "params": {
+   "ids": [
+    "$1.id"
+   ],
+   "gradient": {
+    "kind": "radial",
+    "stops": [
+     {
+      "offset": 0,
+      "color": "#3A2212",
+      "opacity": 0.45
+     },
+     {
+      "offset": 0.55,
+      "color": "#3A2212",
+      "opacity": 0.22
+     },
+     {
+      "offset": 1,
+      "color": "#3A2212",
+      "opacity": 0
+     }
+    ],
+    "aspect": 21
+   }
+  }
+ },
+ {
+  "command": "paint.setStroke",
+  "params": {
+   "ids": [
+    "$1.id"
+   ],
+   "none": true
+  }
+ },
+ {
+  "command": "path.create",
+  "params": {
+   "d": "M13 9 H52 V45 L47 50 H13 Z",
+   "closed": true
+  }
+ },
+ {
+  "command": "paint.setFill",
+  "params": {
+   "ids": [
+    "$4.id"
+   ],
+   "color": "#22467A"
+  }
+ },
+ {
+  "command": "paint.setStroke",
+  "params": {
+   "ids": [
+    "$4.id"
+   ],
+   "none": true
+  }
+ },
+ {
+  "command": "stroke.set",
+  "params": {
+   "ids": [
+    "$4.id"
+   ],
+   "weight": 1,
+   "cap": "round",
+   "join": "round",
+   "align": "center"
+  }
+ },
+ {
+  "command": "paint.setStroke",
+  "params": {
+   "ids": [
+    "$4.id"
+   ],
+   "color": "#16335C"
+  }
+ },
+ {
+  "command": "path.create",
+  "params": {
+   "d": "M12 10 H49 L55 16 V50 H18 L12 44 Z",
+   "closed": true
+  }
+ },
+ {
+  "command": "paint.setFill",
+  "params": {
+   "ids": [
+    "$9.id"
+   ],
+   "gradient": {
+    "kind": "linear",
+    "stops": [
+     {
+      "offset": 0,
+      "color": "#9CC8F4"
+     },
+     {
+      "offset": 0.45,
+      "color": "#5B94D6"
+     },
+     {
+      "offset": 1,
+      "color": "#3568A8"
+     }
+    ],
+    "start": [
+     12,
+     10
+    ],
+    "end": [
+     55,
+     50
+    ]
+   }
+  }
+ },
+ {
+  "command": "paint.setStroke",
+  "params": {
+   "ids": [
+    "$9.id"
+   ],
+   "none": true
+  }
+ },
+ {
+  "command": "stroke.set",
+  "params": {
+   "ids": [
+    "$9.id"
+   ],
+   "weight": 1.1,
+   "cap": "round",
+   "join": "round",
+   "align": "center"
+  }
+ },
+ {
+  "command": "paint.setStroke",
+  "params": {
+   "ids": [
+    "$9.id"
+   ],
+   "color": "#1D4B85"
+  }
+ },
+ {
+  "command": "path.create",
+  "params": {
+   "d": "M49 10 L55 16 H49 Z",
+   "closed": true
+  }
+ },
+ {
+  "command": "paint.setFill",
+  "params": {
+   "ids": [
+    "$14.id"
+   ],
+   "gradient": {
+    "kind": "linear",
+    "stops": [
+     {
+      "offset": 0,
+      "color": "#CFE6FF"
+     },
+     {
+      "offset": 1,
+      "color": "#9CC8F4"
+     }
+    ],
+    "start": [
+     49,
+     10
+    ],
+    "end": [
+     55,
+     16
+    ]
+   }
+  }
+ },
+ {
+  "command": "paint.setStroke",
+  "params": {
+   "ids": [
+    "$14.id"
+   ],
+   "none": true
+  }
+ },
+ {
+  "command": "stroke.set",
+  "params": {
+   "ids": [
+    "$14.id"
+   ],
+   "weight": 0.9,
+   "cap": "round",
+   "join": "round",
+   "align": "center"
+  }
+ },
+ {
+  "command": "paint.setStroke",
+  "params": {
+   "ids": [
+    "$14.id"
+   ],
+   "color": "#1D4B85"
+  }
+ },
+ {
+  "command": "path.create",
+  "params": {
+   "d": "M18 18 H52 M18 28 H52 M18 38 H52 M18 48 H52 M22 14 V50 M32 14 V50 M42 14 V50 M52 14 V50",
+   "closed": true
+  }
+ },
+ {
+  "command": "paint.setFill",
+  "params": {
+   "ids": [
+    "$19.id"
+   ],
+   "none": true
+  }
+ },
+ {
+  "command": "stroke.set",
+  "params": {
+   "ids": [
+    "$19.id"
+   ],
+   "weight": 1,
+   "cap": "round",
+   "join": "round",
+   "align": "center"
+  }
+ },
+ {
+  "command": "paint.setStroke",
+  "params": {
+   "ids": [
+    "$19.id"
+   ],
+   "color": "#D6EBFF"
+  }
+ },
+ {
+  "command": "transparency.set",
+  "params": {
+   "ids": [
+    "$19.id"
+   ],
+   "opacity": 38,
+   "target": "object"
+  }
+ },
+ {
+  "command": "path.create",
+  "params": {
+   "d": "M21 22 H31 V34 H37 V44 H47 V30 H43",
+   "closed": true
+  }
+ },
+ {
+  "command": "paint.setFill",
+  "params": {
+   "ids": [
+    "$24.id"
+   ],
+   "none": true
+  }
+ },
+ {
+  "command": "stroke.set",
+  "params": {
+   "ids": [
+    "$24.id"
+   ],
+   "weight": 1.8,
+   "cap": "round",
+   "join": "round",
+   "align": "center"
+  }
+ },
+ {
+  "command": "paint.setStroke",
+  "params": {
+   "ids": [
+    "$24.id"
+   ],
+   "color": "#EAF4FF"
+  }
+ },
+ {
+  "command": "transparency.set",
+  "params": {
+   "ids": [
+    "$24.id"
+   ],
+   "opacity": 85,
+   "target": "object"
+  }
+ },
+ {
+  "command": "path.create",
+  "params": {
+   "d": "M24 40 H34 V46",
+   "closed": true
+  }
+ },
+ {
+  "command": "paint.setFill",
+  "params": {
+   "ids": [
+    "$29.id"
+   ],
+   "none": true
+  }
+ },
+ {
+  "command": "stroke.set",
+  "params": {
+   "ids": [
+    "$29.id"
+   ],
+   "weight": 1.5,
+   "cap": "round",
+   "join": "round",
+   "align": "center"
+  }
+ },
+ {
+  "command": "paint.setStroke",
+  "params": {
+   "ids": [
+    "$29.id"
+   ],
+   "color": "#EAF4FF"
+  }
+ },
+ {
+  "command": "transparency.set",
+  "params": {
+   "ids": [
+    "$29.id"
+   ],
+   "opacity": 65,
+   "target": "object"
+  }
+ },
+ {
+  "command": "shape.star",
+  "params": {
+   "cx": 20.1,
+   "cy": 42.1,
+   "radius1": 5.2,
+   "radius2": 2.1,
+   "points": 5,
+   "rotation": -90
+  }
+ },
+ {
+  "command": "paint.setFill",
+  "params": {
+   "ids": [
+    "$34.id"
+   ],
+   "color": "#A65B0F"
+  }
+ },
+ {
+  "command": "paint.setStroke",
+  "params": {
+   "ids": [
+    "$34.id"
+   ],
+   "none": true
+  }
+ },
+ {
+  "command": "stroke.set",
+  "params": {
+   "ids": [
+    "$34.id"
+   ],
+   "weight": 1,
+   "cap": "round",
+   "join": "round",
+   "align": "center"
+  }
+ },
+ {
+  "command": "paint.setStroke",
+  "params": {
+   "ids": [
+    "$34.id"
+   ],
+   "color": "#8F5615"
+  }
+ },
+ {
+  "command": "shape.star",
+  "params": {
+   "cx": 19,
+   "cy": 41,
+   "radius1": 5.2,
+   "radius2": 2.1,
+   "points": 5,
+   "rotation": -90
+  }
+ },
+ {
+  "command": "paint.setFill",
+  "params": {
+   "ids": [
+    "$39.id"
+   ],
+   "gradient": {
+    "kind": "linear",
+    "stops": [
+     {
+      "offset": 0,
+      "color": "#FFE79E"
+     },
+     {
+      "offset": 0.55,
+      "color": "#F7C255"
+     },
+     {
+      "offset": 1,
+      "color": "#D98B22"
+     }
+    ],
+    "start": [
+     13.8,
+     35.8
+    ],
+    "end": [
+     24.2,
+     46.2
+    ]
+   }
+  }
+ },
+ {
+  "command": "paint.setStroke",
+  "params": {
+   "ids": [
+    "$39.id"
+   ],
+   "none": true
+  }
+ },
+ {
+  "command": "stroke.set",
+  "params": {
+   "ids": [
+    "$39.id"
+   ],
+   "weight": 1.1,
+   "cap": "round",
+   "join": "round",
+   "align": "center"
+  }
+ },
+ {
+  "command": "paint.setStroke",
+  "params": {
+   "ids": [
+    "$39.id"
+   ],
+   "color": "#8F5615"
+  }
+ },
+ {
+  "command": "shape.ellipse",
+  "params": {
+   "x": 16.4,
+   "y": 38.5,
+   "width": 3.2,
+   "height": 2.2
+  }
+ },
+ {
+  "command": "paint.setFill",
+  "params": {
+   "ids": [
+    "$44.id"
+   ],
+   "gradient": {
+    "kind": "radial",
+    "stops": [
+     {
+      "offset": 0,
+      "color": "#FFFFFF",
+      "opacity": 0.8
+     },
+     {
+      "offset": 1,
+      "color": "#FFFFFF",
+      "opacity": 0
+     }
+    ],
+    "aspect": 69
+   }
+  }
+ },
+ {
+  "command": "paint.setStroke",
+  "params": {
+   "ids": [
+    "$44.id"
+   ],
+   "none": true
+  }
+ },
+ {
+  "command": "file.save",
+  "params": {
+   "path": "C:/Users/James Cos/.t3/projects/roblox/projects/roblox/assets/upgrade-icons/upgrade-thiefdrop.vectorcraft",
+   "format": "vectorcraft"
+  }
+ },
+ {
+  "command": "file.export",
+  "params": {
+   "path": "C:/Users/James Cos/.t3/projects/roblox/projects/roblox/assets/upgrade-icons/upgrade-thiefdrop.svg",
+   "format": "svg"
+  }
+ },
+ {
+  "command": "file.export",
+  "params": {
+   "path": "C:/Users/James Cos/AppData/Local/Temp/opencode/upgrade-icons/upgrade-thiefdrop.png",
+   "format": "png",
+   "scale": 8,
+   "background": "transparent"
+  }
+ },
+ {
+  "command": "file.export",
+  "params": {
+   "path": "C:/Users/James Cos/.t3/projects/roblox/projects/roblox/assets/upgrade-icons/upgrade-thiefdrop.png",
+   "format": "png",
+   "scale": 8,
+   "background": "transparent"
+  }
+ }
+]

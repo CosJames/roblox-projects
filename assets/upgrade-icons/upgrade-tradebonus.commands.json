@@ -1,0 +1,580 @@
+[
+ {
+  "command": "file.new",
+  "params": {
+   "name": "upgrade-tradebonus",
+   "width": 64,
+   "height": 64,
+   "units": "Pixels",
+   "backgroundContents": "transparent",
+   "colorMode": "rgb"
+  }
+ },
+ {
+  "command": "shape.ellipse",
+  "params": {
+   "x": 13,
+   "y": 53.5,
+   "width": 38,
+   "height": 8
+  }
+ },
+ {
+  "command": "paint.setFill",
+  "params": {
+   "ids": [
+    "$1.id"
+   ],
+   "gradient": {
+    "kind": "radial",
+    "stops": [
+     {
+      "offset": 0,
+      "color": "#3A2212",
+      "opacity": 0.45
+     },
+     {
+      "offset": 0.55,
+      "color": "#3A2212",
+      "opacity": 0.22
+     },
+     {
+      "offset": 1,
+      "color": "#3A2212",
+      "opacity": 0
+     }
+    ],
+    "aspect": 21
+   }
+  }
+ },
+ {
+  "command": "paint.setStroke",
+  "params": {
+   "ids": [
+    "$1.id"
+   ],
+   "none": true
+  }
+ },
+ {
+  "command": "path.create",
+  "params": {
+   "d": "M13 11 H47 V43 L42 47 H13 Z",
+   "closed": true
+  }
+ },
+ {
+  "command": "paint.setFill",
+  "params": {
+   "ids": [
+    "$4.id"
+   ],
+   "color": "#22467A"
+  }
+ },
+ {
+  "command": "paint.setStroke",
+  "params": {
+   "ids": [
+    "$4.id"
+   ],
+   "none": true
+  }
+ },
+ {
+  "command": "stroke.set",
+  "params": {
+   "ids": [
+    "$4.id"
+   ],
+   "weight": 1,
+   "cap": "round",
+   "join": "round",
+   "align": "center"
+  }
+ },
+ {
+  "command": "paint.setStroke",
+  "params": {
+   "ids": [
+    "$4.id"
+   ],
+   "color": "#16335C"
+  }
+ },
+ {
+  "command": "path.create",
+  "params": {
+   "d": "M11 13 H45 V45 L44 46 H11 Z",
+   "closed": true
+  }
+ },
+ {
+  "command": "paint.setFill",
+  "params": {
+   "ids": [
+    "$9.id"
+   ],
+   "gradient": {
+    "kind": "linear",
+    "stops": [
+     {
+      "offset": 0,
+      "color": "#9CC8F4"
+     },
+     {
+      "offset": 0.5,
+      "color": "#5B94D6"
+     },
+     {
+      "offset": 1,
+      "color": "#3568A8"
+     }
+    ],
+    "start": [
+     11,
+     13
+    ],
+    "end": [
+     45,
+     46
+    ]
+   }
+  }
+ },
+ {
+  "command": "paint.setStroke",
+  "params": {
+   "ids": [
+    "$9.id"
+   ],
+   "none": true
+  }
+ },
+ {
+  "command": "stroke.set",
+  "params": {
+   "ids": [
+    "$9.id"
+   ],
+   "weight": 1.1,
+   "cap": "round",
+   "join": "round",
+   "align": "center"
+  }
+ },
+ {
+  "command": "paint.setStroke",
+  "params": {
+   "ids": [
+    "$9.id"
+   ],
+   "color": "#1D4B85"
+  }
+ },
+ {
+  "command": "path.create",
+  "params": {
+   "d": "M16 21 H38 M16 28 H38 M16 35 H33",
+   "closed": true
+  }
+ },
+ {
+  "command": "paint.setFill",
+  "params": {
+   "ids": [
+    "$14.id"
+   ],
+   "none": true
+  }
+ },
+ {
+  "command": "stroke.set",
+  "params": {
+   "ids": [
+    "$14.id"
+   ],
+   "weight": 2,
+   "cap": "round",
+   "join": "round",
+   "align": "center"
+  }
+ },
+ {
+  "command": "paint.setStroke",
+  "params": {
+   "ids": [
+    "$14.id"
+   ],
+   "color": "#EAF4FF"
+  }
+ },
+ {
+  "command": "transparency.set",
+  "params": {
+   "ids": [
+    "$14.id"
+   ],
+   "opacity": 70,
+   "target": "object"
+  }
+ },
+ {
+  "command": "shape.rectangle",
+  "params": {
+   "x": 32,
+   "y": 34,
+   "width": 24,
+   "height": 20,
+   "radius": 4.5
+  }
+ },
+ {
+  "command": "paint.setFill",
+  "params": {
+   "ids": [
+    "$19.id"
+   ],
+   "color": "#8F5615"
+  }
+ },
+ {
+  "command": "paint.setStroke",
+  "params": {
+   "ids": [
+    "$19.id"
+   ],
+   "none": true
+  }
+ },
+ {
+  "command": "shape.rectangle",
+  "params": {
+   "x": 31,
+   "y": 33,
+   "width": 24,
+   "height": 20,
+   "radius": 4.5
+  }
+ },
+ {
+  "command": "paint.setFill",
+  "params": {
+   "ids": [
+    "$22.id"
+   ],
+   "gradient": {
+    "kind": "linear",
+    "stops": [
+     {
+      "offset": 0,
+      "color": "#FFE79E"
+     },
+     {
+      "offset": 0.5,
+      "color": "#F7C255"
+     },
+     {
+      "offset": 1,
+      "color": "#D98B22"
+     }
+    ],
+    "start": [
+     43,
+     33
+    ],
+    "end": [
+     43,
+     53
+    ]
+   }
+  }
+ },
+ {
+  "command": "paint.setStroke",
+  "params": {
+   "ids": [
+    "$22.id"
+   ],
+   "none": true
+  }
+ },
+ {
+  "command": "stroke.set",
+  "params": {
+   "ids": [
+    "$22.id"
+   ],
+   "weight": 1.2,
+   "cap": "round",
+   "join": "round",
+   "align": "center"
+  }
+ },
+ {
+  "command": "paint.setStroke",
+  "params": {
+   "ids": [
+    "$22.id"
+   ],
+   "color": "#8F5615"
+  }
+ },
+ {
+  "command": "shape.rectangle",
+  "params": {
+   "x": 33.5,
+   "y": 35,
+   "width": 19,
+   "height": 3,
+   "radius": 1.5
+  }
+ },
+ {
+  "command": "paint.setFill",
+  "params": {
+   "ids": [
+    "$27.id"
+   ],
+   "color": "#fff1c5"
+  }
+ },
+ {
+  "command": "paint.setStroke",
+  "params": {
+   "ids": [
+    "$27.id"
+   ],
+   "none": true
+  }
+ },
+ {
+  "command": "transparency.set",
+  "params": {
+   "ids": [
+    "$27.id"
+   ],
+   "opacity": 75,
+   "target": "object"
+  }
+ },
+ {
+  "command": "shape.rectangle",
+  "params": {
+   "x": 42,
+   "y": 38,
+   "width": 4,
+   "height": 12,
+   "radius": 1.6
+  }
+ },
+ {
+  "command": "shape.rectangle",
+  "params": {
+   "x": 38,
+   "y": 42,
+   "width": 12,
+   "height": 4,
+   "radius": 1.6
+  }
+ },
+ {
+  "command": "paint.setFill",
+  "params": {
+   "ids": [
+    "$31.id",
+    "$32.id"
+   ],
+   "color": "#1A6A31"
+  }
+ },
+ {
+  "command": "paint.setStroke",
+  "params": {
+   "ids": [
+    "$31.id",
+    "$32.id"
+   ],
+   "none": true
+  }
+ },
+ {
+  "command": "shape.rectangle",
+  "params": {
+   "x": 42,
+   "y": 37,
+   "width": 4,
+   "height": 12,
+   "radius": 1.6
+  }
+ },
+ {
+  "command": "paint.setFill",
+  "params": {
+   "ids": [
+    "$35.id"
+   ],
+   "gradient": {
+    "kind": "linear",
+    "stops": [
+     {
+      "offset": 0,
+      "color": "#9BEFB4"
+     },
+     {
+      "offset": 0.5,
+      "color": "#54CC77"
+     },
+     {
+      "offset": 1,
+      "color": "#2A9448"
+     }
+    ],
+    "start": [
+     44,
+     37
+    ],
+    "end": [
+     44,
+     49
+    ]
+   }
+  }
+ },
+ {
+  "command": "paint.setStroke",
+  "params": {
+   "ids": [
+    "$35.id"
+   ],
+   "none": true
+  }
+ },
+ {
+  "command": "stroke.set",
+  "params": {
+   "ids": [
+    "$35.id"
+   ],
+   "weight": 0.9,
+   "cap": "round",
+   "join": "round",
+   "align": "center"
+  }
+ },
+ {
+  "command": "paint.setStroke",
+  "params": {
+   "ids": [
+    "$35.id"
+   ],
+   "color": "#1A6A31"
+  }
+ },
+ {
+  "command": "shape.rectangle",
+  "params": {
+   "x": 38,
+   "y": 41,
+   "width": 12,
+   "height": 4,
+   "radius": 1.6
+  }
+ },
+ {
+  "command": "paint.setFill",
+  "params": {
+   "ids": [
+    "$40.id"
+   ],
+   "gradient": {
+    "kind": "linear",
+    "stops": [
+     {
+      "offset": 0,
+      "color": "#9BEFB4"
+     },
+     {
+      "offset": 0.5,
+      "color": "#54CC77"
+     },
+     {
+      "offset": 1,
+      "color": "#2A9448"
+     }
+    ],
+    "start": [
+     44,
+     41
+    ],
+    "end": [
+     44,
+     45
+    ]
+   }
+  }
+ },
+ {
+  "command": "paint.setStroke",
+  "params": {
+   "ids": [
+    "$40.id"
+   ],
+   "none": true
+  }
+ },
+ {
+  "command": "stroke.set",
+  "params": {
+   "ids": [
+    "$40.id"
+   ],
+   "weight": 0.9,
+   "cap": "round",
+   "join": "round",
+   "align": "center"
+  }
+ },
+ {
+  "command": "paint.setStroke",
+  "params": {
+   "ids": [
+    "$40.id"
+   ],
+   "color": "#1A6A31"
+  }
+ },
+ {
+  "command": "file.save",
+  "params": {
+   "path": "C:/Users/James Cos/.t3/projects/roblox/projects/roblox/assets/upgrade-icons/upgrade-tradebonus.vectorcraft",
+   "format": "vectorcraft"
+  }
+ },
+ {
+  "command": "file.export",
+  "params": {
+   "path": "C:/Users/James Cos/.t3/projects/roblox/projects/roblox/assets/upgrade-icons/upgrade-tradebonus.svg",
+   "format": "svg"
+  }
+ },
+ {
+  "command": "file.export",
+  "params": {
+   "path": "C:/Users/James Cos/AppData/Local/Temp/opencode/upgrade-icons/upgrade-tradebonus.png",
+   "format": "png",
+   "scale": 8,
+   "background": "transparent"
+  }
+ },
+ {
+  "command": "file.export",
+  "params": {
+   "path": "C:/Users/James Cos/.t3/projects/roblox/projects/roblox/assets/upgrade-icons/upgrade-tradebonus.png",
+   "format": "png",
+   "scale": 8,
+   "background": "transparent"
+  }
+ }
+]

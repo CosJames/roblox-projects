@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="64" height="64" viewBox="0 0 64 64">
+  <defs>
+    <radialGradient id="radial-gradient-1" cx="0" cy="0" r="21" gradientTransform="matrix(1 0 0 0.19 32 56.5)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#3a2212" stop-opacity="0.45"/>
+      <stop offset="0.55" stop-color="#3a2212" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#3a2212" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="linear-gradient-1" x1="7" y1="33" x2="51" y2="33" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#f6f4ed"/>
+      <stop offset="0.5" stop-color="#f4f1e8"/>
+      <stop offset="1" stop-color="#d0c9c0"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-2" x1="23" y1="23" x2="23" y2="42" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#3d4a5e"/>
+      <stop offset="1" stop-color="#252d3b"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-3" x1="13.5" y1="24.5" x2="33.5" y2="40" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#a9d8e7" stop-opacity="0.55"/>
+      <stop offset="0.5" stop-color="#7fb7d6" stop-opacity="0.25"/>
+      <stop offset="1" stop-color="#a9d8e7" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-4" x1="38" y1="32" x2="41.2" y2="32" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#d6dfe8"/>
+      <stop offset="1" stop-color="#7b8996"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-5" x1="43" y1="24" x2="43" y2="31" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#b8ffc8"/>
+      <stop offset="1" stop-color="#4ed473"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-6" x1="43" y1="33" x2="43" y2="36.4" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#a7b4c2"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-7" x1="43" y1="38" x2="43" y2="41.4" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#a7b4c2"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-8" x1="15" y1="48" x2="15" y2="51.4" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#d6dfe8"/>
+      <stop offset="1" stop-color="#7b8996"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-9" x1="48" y1="48" x2="48" y2="51.4" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#d6dfe8"/>
+      <stop offset="1" stop-color="#7b8996"/>
+    </linearGradient>
+  </defs>
+  <title>upgrade-microwave</title>
+  <g id="Layer_1" data-name="Layer 1">
+    <path d="M11 56.5 C11 54.291 20.402 52.5 32 52.5 C43.598 52.5 53 54.291 53 56.5 C53 58.709 43.598 60.5 32 60.5 C20.402 60.5 11 58.709 11 56.5 Z" fill="url(#radial-gradient-1)"/>
+    <path d="M7 18 L13 12 L57 12 L51 18 Z" fill="#f9f7f2" stroke="#8c8474" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M51 18 L57 12 L57 42 L51 48 Z" fill="#bbb3a9" stroke="#8c8474" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M12 18 L46 18 C48.761 18 51 20.239 51 23 L51 43 C51 45.761 48.761 48 46 48 L12 48 C9.239 48 7 45.761 7 43 L7 23 C7 20.239 9.239 18 12 18 Z" fill="url(#linear-gradient-1)" stroke="#8c8474" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M13.6 23 L33.4 23 C34.836 23 36 24.164 36 25.6 L36 39.4 C36 40.836 34.836 42 33.4 42 L13.6 42 C12.164 42 11 40.836 11 39.4 L11 25.6 C11 24.164 12.164 23 13.6 23 Z" fill="url(#linear-gradient-2)" stroke="#7c8894" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M13.5 24.5 L33.5 24.5 L33.5 33 C29 31.5 22 31.5 17.5 34 C15.2 32 13.5 29 13.5 24.5 Z" fill="url(#linear-gradient-3)"/>
+    <path d="M14.5 38 C19 34.5 26 34.5 31.5 37" fill="none" stroke="#9fc9dc" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" opacity="0.4"/>
+    <path d="M39.6 24 L39.6 24 C40.484 24 41.2 24.716 41.2 25.6 L41.2 38.4 C41.2 39.284 40.484 40 39.6 40 L39.6 40 C38.716 40 38 39.284 38 38.4 L38 25.6 C38 24.716 38.716 24 39.6 24 Z" fill="url(#linear-gradient-4)" stroke="#5c6773" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M44.6 24 L49.9 24 C50.784 24 51.5 24.716 51.5 25.6 L51.5 29.4 C51.5 30.284 50.784 31 49.9 31 L44.6 31 C43.716 31 43 30.284 43 29.4 L43 25.6 C43 24.716 43.716 24 44.6 24 Z" fill="url(#linear-gradient-5)" stroke="#1e7a3c" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M44.4 33 L50.1 33 C50.873 33 51.5 33.627 51.5 34.4 L51.5 35 C51.5 35.773 50.873 36.4 50.1 36.4 L44.4 36.4 C43.627 36.4 43 35.773 43 35 L43 34.4 C43 33.627 43.627 33 44.4 33 Z" fill="url(#linear-gradient-6)" stroke="#6f7c89" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M44.4 38 L50.1 38 C50.873 38 51.5 38.627 51.5 39.4 L51.5 40 C51.5 40.773 50.873 41.4 50.1 41.4 L44.4 41.4 C43.627 41.4 43 40.773 43 40 L43 39.4 C43 38.627 43.627 38 44.4 38 Z" fill="url(#linear-gradient-7)" stroke="#6f7c89" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M13.7 48 L16.8 48 C17.739 48 18.5 48.761 18.5 49.7 L18.5 49.7 C18.5 50.639 17.739 51.4 16.8 51.4 L13.7 51.4 C12.761 51.4 12 50.639 12 49.7 L12 49.7 C12 48.761 12.761 48 13.7 48 Z" fill="url(#linear-gradient-8)" stroke="#5c6773" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M46.7 48 L49.8 48 C50.739 48 51.5 48.761 51.5 49.7 L51.5 49.7 C51.5 50.639 50.739 51.4 49.8 51.4 L46.7 51.4 C45.761 51.4 45 50.639 45 49.7 L45 49.7 C45 48.761 45.761 48 46.7 48 Z" fill="url(#linear-gradient-9)" stroke="#5c6773" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>

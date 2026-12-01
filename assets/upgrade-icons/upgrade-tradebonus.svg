@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="64" height="64" viewBox="0 0 64 64">
+  <defs>
+    <radialGradient id="radial-gradient-1" cx="0" cy="0" r="19" gradientTransform="matrix(1 0 0 0.21 32 57.5)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#3a2212" stop-opacity="0.45"/>
+      <stop offset="0.55" stop-color="#3a2212" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#3a2212" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="linear-gradient-1" x1="11" y1="13" x2="45" y2="46" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#9cc8f4"/>
+      <stop offset="0.5" stop-color="#5b94d6"/>
+      <stop offset="1" stop-color="#3568a8"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-2" x1="43" y1="33" x2="43" y2="53" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffe79e"/>
+      <stop offset="0.5" stop-color="#f7c255"/>
+      <stop offset="1" stop-color="#d98b22"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-3" x1="44" y1="37" x2="44" y2="49" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#9befb4"/>
+      <stop offset="0.5" stop-color="#54cc77"/>
+      <stop offset="1" stop-color="#2a9448"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-4" x1="44" y1="41" x2="44" y2="45" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#9befb4"/>
+      <stop offset="0.5" stop-color="#54cc77"/>
+      <stop offset="1" stop-color="#2a9448"/>
+    </linearGradient>
+  </defs>
+  <title>upgrade-tradebonus</title>
+  <g id="Layer_1" data-name="Layer 1">
+    <path d="M13 57.5 C13 55.291 21.507 53.5 32 53.5 C42.493 53.5 51 55.291 51 57.5 C51 59.709 42.493 61.5 32 61.5 C21.507 61.5 13 59.709 13 57.5 Z" fill="url(#radial-gradient-1)"/>
+    <path d="M13 11 L47 11 L47 43 L42 47 L13 47 Z" fill="#22467a" stroke="#16335c" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M11 13 L45 13 L45 45 L44 46 L11 46 Z" fill="url(#linear-gradient-1)" stroke="#1d4b85" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M16 21 L38 21 M16 28 L38 28 M16 35 L33 35" fill="none" stroke="#eaf4ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="0.7"/>
+    <path d="M36.5 34 L51.5 34 C53.985 34 56 36.015 56 38.5 L56 49.5 C56 51.985 53.985 54 51.5 54 L36.5 54 C34.015 54 32 51.985 32 49.5 L32 38.5 C32 36.015 34.015 34 36.5 34 Z" fill="#8f5615"/>
+    <path d="M35.5 33 L50.5 33 C52.985 33 55 35.015 55 37.5 L55 48.5 C55 50.985 52.985 53 50.5 53 L35.5 53 C33.015 53 31 50.985 31 48.5 L31 37.5 C31 35.015 33.015 33 35.5 33 Z" fill="url(#linear-gradient-2)" stroke="#8f5615" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M35 35 L51 35 C51.828 35 52.5 35.672 52.5 36.5 L52.5 36.5 C52.5 37.328 51.828 38 51 38 L35 38 C34.172 38 33.5 37.328 33.5 36.5 L33.5 36.5 C33.5 35.672 34.172 35 35 35 Z" fill="#fff1c5" opacity="0.75"/>
+    <path d="M43.6 38 L44.4 38 C45.284 38 46 38.716 46 39.6 L46 48.4 C46 49.284 45.284 50 44.4 50 L43.6 50 C42.716 50 42 49.284 42 48.4 L42 39.6 C42 38.716 42.716 38 43.6 38 Z" fill="#1a6a31"/>
+    <path d="M39.6 42 L48.4 42 C49.284 42 50 42.716 50 43.6 L50 44.4 C50 45.284 49.284 46 48.4 46 L39.6 46 C38.716 46 38 45.284 38 44.4 L38 43.6 C38 42.716 38.716 42 39.6 42 Z" fill="#1a6a31"/>
+    <path d="M43.6 37 L44.4 37 C45.284 37 46 37.716 46 38.6 L46 47.4 C46 48.284 45.284 49 44.4 49 L43.6 49 C42.716 49 42 48.284 42 47.4 L42 38.6 C42 37.716 42.716 37 43.6 37 Z" fill="url(#linear-gradient-3)" stroke="#1a6a31" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M39.6 41 L48.4 41 C49.284 41 50 41.716 50 42.6 L50 43.4 C50 44.284 49.284 45 48.4 45 L39.6 45 C38.716 45 38 44.284 38 43.4 L38 42.6 C38 41.716 38.716 41 39.6 41 Z" fill="url(#linear-gradient-4)" stroke="#1a6a31" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>

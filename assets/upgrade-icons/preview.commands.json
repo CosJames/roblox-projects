@@ -1,0 +1,178 @@
+[
+ {
+  "command": "file.new",
+  "params": {
+   "name": "upgrade preview",
+   "width": 512,
+   "height": 216,
+   "units": "Pixels",
+   "backgroundContents": "transparent",
+   "colorMode": "rgb"
+  }
+ },
+ {
+  "command": "file.place",
+  "params": {
+   "path": "C:/Users/James Cos/.t3/projects/roblox/projects/roblox/assets/upgrade-icons/upgrade-tipjar.png",
+   "rect": [
+    4,
+    4,
+    64,
+    64
+   ]
+  }
+ },
+ {
+  "command": "file.place",
+  "params": {
+   "path": "C:/Users/James Cos/.t3/projects/roblox/projects/roblox/assets/upgrade-icons/upgrade-charmslots.png",
+   "rect": [
+    76,
+    4,
+    64,
+    64
+   ]
+  }
+ },
+ {
+  "command": "file.place",
+  "params": {
+   "path": "C:/Users/James Cos/.t3/projects/roblox/projects/roblox/assets/upgrade-icons/upgrade-charmreturn.png",
+   "rect": [
+    148,
+    4,
+    64,
+    64
+   ]
+  }
+ },
+ {
+  "command": "file.place",
+  "params": {
+   "path": "C:/Users/James Cos/.t3/projects/roblox/projects/roblox/assets/upgrade-icons/upgrade-microwave.png",
+   "rect": [
+    220,
+    4,
+    64,
+    64
+   ]
+  }
+ },
+ {
+  "command": "file.place",
+  "params": {
+   "path": "C:/Users/James Cos/.t3/projects/roblox/projects/roblox/assets/upgrade-icons/upgrade-slushie.png",
+   "rect": [
+    292,
+    4,
+    64,
+    64
+   ]
+  }
+ },
+ {
+  "command": "file.place",
+  "params": {
+   "path": "C:/Users/James Cos/.t3/projects/roblox/projects/roblox/assets/upgrade-icons/upgrade-waterboiler.png",
+   "rect": [
+    364,
+    4,
+    64,
+    64
+   ]
+  }
+ },
+ {
+  "command": "file.place",
+  "params": {
+   "path": "C:/Users/James Cos/.t3/projects/roblox/projects/roblox/assets/upgrade-icons/upgrade-thiefdrop.png",
+   "rect": [
+    436,
+    4,
+    64,
+    64
+   ]
+  }
+ },
+ {
+  "command": "file.place",
+  "params": {
+   "path": "C:/Users/James Cos/.t3/projects/roblox/projects/roblox/assets/upgrade-icons/upgrade-delivery.png",
+   "rect": [
+    4,
+    76,
+    64,
+    64
+   ]
+  }
+ },
+ {
+  "command": "file.place",
+  "params": {
+   "path": "C:/Users/James Cos/.t3/projects/roblox/projects/roblox/assets/upgrade-icons/upgrade-tradebonus.png",
+   "rect": [
+    76,
+    76,
+    64,
+    64
+   ]
+  }
+ },
+ {
+  "command": "file.place",
+  "params": {
+   "path": "C:/Users/James Cos/.t3/projects/roblox/projects/roblox/assets/upgrade-icons/upgrade-cashier.png",
+   "rect": [
+    148,
+    76,
+    64,
+    64
+   ]
+  }
+ },
+ {
+  "command": "file.place",
+  "params": {
+   "path": "C:/Users/James Cos/.t3/projects/roblox/projects/roblox/assets/upgrade-icons/upgrade-clerk.png",
+   "rect": [
+    220,
+    76,
+    64,
+    64
+   ]
+  }
+ },
+ {
+  "command": "file.place",
+  "params": {
+   "path": "C:/Users/James Cos/.t3/projects/roblox/projects/roblox/assets/upgrade-icons/upgrade-guard.png",
+   "rect": [
+    292,
+    76,
+    64,
+    64
+   ]
+  }
+ },
+ {
+  "command": "file.place",
+  "params": {
+   "path": "C:/Users/James Cos/.t3/projects/roblox/projects/roblox/assets/upgrade-icons/upgrade-janitor.png",
+   "rect": [
+    364,
+    76,
+    64,
+    64
+   ]
+  }
+ },
+ {
+  "command": "file.export",
+  "params": {
+   "path": "C:/Users/James Cos/.t3/projects/roblox/projects/roblox/assets/upgrade-icons/upgrade-preview.png",
+   "format": "png",
+   "scale": 3,
+   "background": "transparent"
+  }
+ }
+]
