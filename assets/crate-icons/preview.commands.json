@@ -1,0 +1,90 @@
+[
+ {
+  "command": "file.new",
+  "params": {
+   "name": "crate preview",
+   "width": 404,
+   "height": 164,
+   "units": "Pixels",
+   "backgroundContents": "transparent",
+   "colorMode": "rgb"
+  }
+ },
+ {
+  "command": "paint.setFill",
+  "params": {
+   "color": "#FFF4DE"
+  }
+ },
+ {
+  "command": "shape.rectangle",
+  "params": {
+   "x": 0,
+   "y": 0,
+   "width": 404,
+   "height": 164,
+   "radius": 8
+  }
+ },
+ {
+  "command": "select.none",
+  "params": {}
+ },
+ {
+  "command": "file.place",
+  "params": {
+   "path": "C:/Users/James Cos/.t3/projects/roblox/projects/roblox/assets/crate-icons/crate-premium.png",
+   "rect": [
+    10,
+    10,
+    50,
+    50
+   ]
+  }
+ },
+ {
+  "command": "file.place",
+  "params": {
+   "path": "C:/Users/James Cos/.t3/projects/roblox/projects/roblox/assets/crate-icons/crate-premium.png",
+   "rect": [
+    70,
+    10,
+    64,
+    64
+   ]
+  }
+ },
+ {
+  "command": "file.place",
+  "params": {
+   "path": "C:/Users/James Cos/.t3/projects/roblox/projects/roblox/assets/crate-icons/crate-premium.png",
+   "rect": [
+    144,
+    10,
+    96,
+    96
+   ]
+  }
+ },
+ {
+  "command": "file.place",
+  "params": {
+   "path": "C:/Users/James Cos/.t3/projects/roblox/projects/roblox/assets/crate-icons/crate-premium.png",
+   "rect": [
+    250,
+    10,
+    144,
+    144
+   ]
+  }
+ },
+ {
+  "command": "file.export",
+  "params": {
+   "path": "C:/Users/James Cos/.t3/projects/roblox/projects/roblox/assets/crate-icons/crate-preview.png",
+   "format": "png",
+   "scale": 2,
+   "background": "transparent"
+  }
+ }
+]
