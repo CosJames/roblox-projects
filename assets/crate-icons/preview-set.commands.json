@@ -1,0 +1,162 @@
+[
+ {
+  "command": "file.new",
+  "params": {
+   "name": "crate set preview",
+   "width": 656,
+   "height": 204,
+   "units": "Pixels",
+   "backgroundContents": "transparent",
+   "colorMode": "rgb"
+  }
+ },
+ {
+  "command": "paint.setFill",
+  "params": {
+   "color": "#F1D9A6"
+  }
+ },
+ {
+  "command": "shape.rectangle",
+  "params": {
+   "x": 0,
+   "y": 0,
+   "width": 656,
+   "height": 204,
+   "radius": 8
+  }
+ },
+ {
+  "command": "select.none",
+  "params": {}
+ },
+ {
+  "command": "file.place",
+  "params": {
+   "path": "C:/Users/James Cos/.t3/projects/roblox/projects/roblox/assets/crate-icons/crate-food.png",
+   "rect": [
+    48,
+    16,
+    48,
+    48
+   ]
+  }
+ },
+ {
+  "command": "file.place",
+  "params": {
+   "path": "C:/Users/James Cos/.t3/projects/roblox/projects/roblox/assets/crate-icons/crate-food.png",
+   "rect": [
+    16,
+    76,
+    112,
+    112
+   ]
+  }
+ },
+ {
+  "command": "file.place",
+  "params": {
+   "path": "C:/Users/James Cos/.t3/projects/roblox/projects/roblox/assets/crate-icons/crate-decor.png",
+   "rect": [
+    176,
+    16,
+    48,
+    48
+   ]
+  }
+ },
+ {
+  "command": "file.place",
+  "params": {
+   "path": "C:/Users/James Cos/.t3/projects/roblox/projects/roblox/assets/crate-icons/crate-decor.png",
+   "rect": [
+    144,
+    76,
+    112,
+    112
+   ]
+  }
+ },
+ {
+  "command": "file.place",
+  "params": {
+   "path": "C:/Users/James Cos/.t3/projects/roblox/projects/roblox/assets/crate-icons/crate-charm.png",
+   "rect": [
+    304,
+    16,
+    48,
+    48
+   ]
+  }
+ },
+ {
+  "command": "file.place",
+  "params": {
+   "path": "C:/Users/James Cos/.t3/projects/roblox/projects/roblox/assets/crate-icons/crate-charm.png",
+   "rect": [
+    272,
+    76,
+    112,
+    112
+   ]
+  }
+ },
+ {
+  "command": "file.place",
+  "params": {
+   "path": "C:/Users/James Cos/.t3/projects/roblox/projects/roblox/assets/crate-icons/crate-food-premium.png",
+   "rect": [
+    432,
+    16,
+    48,
+    48
+   ]
+  }
+ },
+ {
+  "command": "file.place",
+  "params": {
+   "path": "C:/Users/James Cos/.t3/projects/roblox/projects/roblox/assets/crate-icons/crate-food-premium.png",
+   "rect": [
+    400,
+    76,
+    112,
+    112
+   ]
+  }
+ },
+ {
+  "command": "file.place",
+  "params": {
+   "path": "C:/Users/James Cos/.t3/projects/roblox/projects/roblox/assets/crate-icons/crate-decor-premium.png",
+   "rect": [
+    560,
+    16,
+    48,
+    48
+   ]
+  }
+ },
+ {
+  "command": "file.place",
+  "params": {
+   "path": "C:/Users/James Cos/.t3/projects/roblox/projects/roblox/assets/crate-icons/crate-decor-premium.png",
+   "rect": [
+    528,
+    76,
+    112,
+    112
+   ]
+  }
+ },
+ {
+  "command": "file.export",
+  "params": {
+   "path": "C:/Users/James Cos/.t3/projects/roblox/projects/roblox/assets/crate-icons/crate-set-preview.png",
+   "format": "png",
+   "scale": 2,
+   "background": "transparent"
+  }
+ }
+]
