@@ -8,7 +8,7 @@
 // Kinds map 1:1 to LukasConfig.QuestIcons:
 //   deliver -> quest-card, serve -> quest-till, catch -> quest-catch,
 //   hire -> quest-npc, clean -> quest-mop, stock -> quest-box,
-//   stock_food -> quest-food.
+//   stock_food -> quest-food, deliver_food -> quest-delivery.
 import { execFileSync } from "node:child_process";
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
@@ -623,6 +623,79 @@ build("quest-npc", (d) => {
     d.solid(b, "#F08C7C");
     d.opacity(b, 35);
   }
+});
+
+// ======================================================== DELIVERY =========
+// A 3D kraft takeaway bag with a rope handle and a food label: the food the
+// player ordered on the telephone, collected from the delivery area.
+build("quest-delivery", (d) => {
+  d.shadow(32, 58, 19, 4.2);
+
+  // rope handle, drawn first so the bag covers its lower ends
+  const handleDepth = d.path("M21 27 C21 12 43 12 43 27");
+  d.lineOnly(handleDepth, "#8B5A2E", 4.6);
+  const handle = d.path("M21.6 27 C21.6 13.2 42.4 13.2 42.4 27");
+  d.lineOnly(handle, "#C99662", 3.2);
+  const handleLit = d.path("M22.4 27 C22.4 14.4 41.6 14.4 41.6 27");
+  d.lineOnly(handleLit, "#F1D3A6", 1.1);
+  d.opacity(handleLit, 60);
+
+  // dark opening inside the bag
+  const opening = d.path("M15 25 L49 25 L47.4 31.4 Q32 34.8 16.6 31.4 Z");
+  d.vgrad(opening, ["#6B4423", "#3B2310"], 32, 25, 33);
+  d.stroke(opening, "#4A2E12", 0.9);
+
+  // right side face
+  const side = d.path("M49 25 L53.4 29 L50.2 54.4 Q48.6 56.6 45.6 56.8 Z");
+  d.hgrad(side, [WOOD[3], "#5F3B19"], 45, 54, 40);
+  d.stroke(side, "#4A2E12", 1);
+
+  // bag front
+  const body = d.path("M15 25 L49 25 L46.6 55.6 Q32 59.6 17.4 55.6 Z");
+  d.grad(
+    body,
+    [
+      { offset: 0, color: light(WOOD[0], 0.15) },
+      { offset: 0.5, color: WOOD[1] },
+      { offset: 1, color: WOOD[2] },
+    ],
+    [15, 25],
+    [49, 59],
+  );
+  d.stroke(body, "#6E4318", 1.2);
+
+  // folded top edge
+  const fold = d.path("M15 25 L49 25 L48.2 29.4 Q32 33 15.8 29.4 Z");
+  d.hgrad(fold, [light(WOOD[0], 0.45), WOOD[0], WOOD[1]], 15, 49, 27);
+  d.stroke(fold, "#6E4318", 0.9);
+
+  // cream food label with a gold band
+  const label = d.path("M23 34 H41 L39.8 48.6 Q32 51 24.2 48.6 Z");
+  d.vgrad(label, ["#FFFFFF", CREAM[1], CREAM[2]], 32, 34, 49);
+  d.stroke(label, "#A98552", 0.9);
+  const band = d.path("M23.6 37.4 H40.4 L40 40.2 H24 Z");
+  d.hgrad(band, [GOLD[0], GOLD[1], GOLD[2]], 24, 40, 38.8);
+  d.opacity(band, 90);
+
+  // little bowl with steam on the label
+  const bowl = d.path("M27 42.4 H37 C36.4 45.6 34.6 47 32 47 C29.4 47 27.6 45.6 27 42.4 Z");
+  d.vgrad(bowl, ["#F3E5C4", "#C9A66B"], 32, 42.4, 47);
+  d.stroke(bowl, "#A98552", 0.8);
+  const steam = d.line("M30.4 41.6 C29.4 40 31 39.4 30.2 37.8 M33.6 41.6 C34.6 40 33 39.4 33.8 37.8");
+  d.lineOnly(steam, "#FFFFFF", 1.2);
+  d.opacity(steam, 70);
+
+  // paper sheen down the left of the bag
+  const sheen = d.path("M17 27.4 L21.4 27.6 L19.8 54 L16.6 53.2 Z");
+  d.grad(
+    sheen,
+    [
+      { offset: 0, color: "#FFFFFF", opacity: 0.3 },
+      { offset: 1, color: "#FFFFFF", opacity: 0 },
+    ],
+    [17, 27.4],
+    [19.8, 54],
+  );
 });
 
 // =========================================================== BOX ===========
