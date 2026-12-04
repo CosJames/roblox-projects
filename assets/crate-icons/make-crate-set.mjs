@@ -278,10 +278,71 @@ function cloverEmblem(d) {
   d.spec(29.9, 29.4, 1.2, 1.6, 0.55);
 }
 
+// Summer Special Food Crate (2026-12-03): the one crate no shop tab sells.
+// A watermelon slice carries the summer read; sandy timber + an ocean band keep
+// it apart from food (honey/tomato), decor (birch/violet) and charm (cherry/teal).
+function watermelonEmblem(d) {
+  const rind = d.path(
+    "M23.4 28.4 L40.6 28.4 C40.6 37.9 36.8 41.6 32 41.6 C27.2 41.6 23.4 37.9 23.4 28.4 Z",
+  );
+  d.vgrad(rind, ["#8FE07A", "#4FBF52", "#2A8B3B"], 32, 28.4, 41.6);
+  d.stroke(rind, "#1F6B2E", 0.7);
+  const pith = d.path(
+    "M25.1 29.5 L38.9 29.5 C38.9 36.6 35.8 39.9 32 39.9 C28.2 39.9 25.1 36.6 25.1 29.5 Z",
+  );
+  d.vgrad(pith, ["#FFFDF3", "#F2E9C9", "#DFD3A6"], 32, 29.5, 39.9);
+  d.stroke(pith, "#B9AC7E", 0.35);
+  const flesh = d.path(
+    "M26.5 30.5 L37.5 30.5 C37.5 35.7 35.1 38.4 32 38.4 C28.9 38.4 26.5 35.7 26.5 30.5 Z",
+  );
+  d.vgrad(flesh, ["#FF8F86", "#F04A46", "#C2262B"], 32, 30.5, 38.4);
+  d.stroke(flesh, "#8E1719", 0.35);
+  // seeds sit on the flesh, three reads at icon size
+  for (const [sx, sy, rx, ry] of [
+    [29.6, 33.2, 0.55, 0.85],
+    [34.4, 33.2, 0.55, 0.85],
+    [32.0, 36.1, 0.55, 0.85],
+  ]) {
+    const seed = d.ellipse(sx, sy, rx, ry);
+    d.solid(seed, "#3A1414");
+    d.opacity(seed, 92);
+  }
+  d.spec(29.1, 32.0, 1.7, 1.1, 0.45);
+}
+
 function sparkle(d, cx, cy, r) {
   const s = d.star(cx, cy, r, r * 0.32, 4, -90);
   d.solid(s, "#FFF6D2");
   d.opacity(s, 90);
+}
+
+// Gold apple for the black-and-gold premium food crate: same shape as the food
+// apple, recoloured so the emblem stays gold on the dark timber.
+function goldAppleEmblem(d) {
+  const body = d.path(
+    "M32 27.6 C30.4 24.7 26.3 24.6 24.7 27.3 C22.9 30.2 23.6 35.4 26.1 38 C27.6 39.5 29.6 39.9 30.9 39 C31.4 38.6 31.8 38.6 32.4 39 C33.7 39.9 35.7 39.5 37.2 38 C39.7 35.4 40.4 30.2 38.6 27.3 C37 24.6 33.6 24.7 32 27.6 Z",
+  );
+  d.grad(
+    body,
+    [
+      { offset: 0, color: "#FFF3C4" },
+      { offset: 0.42, color: "#F7C255" },
+      { offset: 1, color: "#B9721A" },
+    ],
+    [27, 26],
+    [37, 40],
+  );
+  d.stroke(body, "#6B3A0A", 0.7);
+  const stem = d.line("M32.1 27.2 C32.3 25.6 32.8 24.4 33.6 23.6");
+  d.add("stroke.set", { ids: [stem], weight: 1.3, cap: "round", join: "round", align: "center" });
+  d.add("paint.setStroke", { ids: [stem], color: "#8F5615" });
+  const leaf = d.path("M33.2 25.2 C34.3 22.8 37.4 22.2 39.2 23.5 C38.2 26.1 35.1 26.9 33.2 25.2 Z");
+  d.vgrad(leaf, ["#FFE79E", "#F7C255", "#C98A22"], 36, 22.5, 27);
+  d.stroke(leaf, "#8F5615", 0.55);
+  d.spec(28.6, 29.4, 1.7, 2.6, 0.6);
+  const under = d.ellipse(32, 39.1, 5.6, 1.1);
+  d.solid(under, "#6B3A0A");
+  d.opacity(under, 28);
 }
 
 // --------------------------------------------------------------- crate ----
@@ -296,7 +357,7 @@ function buildCrate(name, opts) {
     colorMode: "rgb",
   });
 
-  const { wood, band, bandEdge, emblem, premium = false } = opts;
+  const { wood, band, bandEdge, emblem, premium = false, outline = OUTLINE } = opts;
   const DX = 5; // iso depth: how far the top face leans right
   const DY = -5.6; // iso depth: how far the top face rises
 
@@ -308,11 +369,11 @@ function buildCrate(name, opts) {
     `M${BX + BW} ${BY} L${BX + BW + DX} ${BY + DY} L${BX + BW + DX} ${BY + BH + DY} L${BX + BW} ${BY + BH} Z`,
   );
   doc.hgrad(bodySide, [wood[2], wood[2], wood[3]], BX + BW, BX + BW + DX, BY + BH / 2);
-  doc.stroke(bodySide, OUTLINE, 1.1);
+  doc.stroke(bodySide, outline, 1.1);
 
   const bodyFront = doc.rect(BX, BY, BW, BH, 3);
   doc.hgrad(bodyFront, [light(wood[1], 0.26), wood[1], dark(wood[1], 0.16)], BX, BX + BW, BY + BH / 2);
-  doc.stroke(bodyFront, OUTLINE, 1.2);
+  doc.stroke(bodyFront, outline, 1.2);
 
   // side planks
   for (const gy of [BY + 8, BY + 17]) {
@@ -335,7 +396,7 @@ function buildCrate(name, opts) {
   for (const rx of [BX + 1.1, BX + BW - 5.1]) {
     const rail = doc.rect(rx, BY + 1.2, 4, BH - 2.4, 1.4);
     doc.hgrad(rail, [light(wood[2], 0.18), wood[2], dark(wood[2], 0.2)], rx, rx + 4, BY + BH / 2);
-    doc.stroke(rail, OUTLINE, 0.9);
+    doc.stroke(rail, outline, 0.9);
   }
 
   // ---- lid --------------------------------------------------------------
@@ -344,7 +405,7 @@ function buildCrate(name, opts) {
     `M${LX + LW} ${LY} L${LX + LW + DX} ${LY + DY} L${LX + LW + DX} ${LY + LH + DY} L${LX + LW} ${LY + LH} Z`,
   );
   doc.hgrad(lidSide, [wood[2], wood[3]], LX + LW, LX + LW + DX, LY + LH / 2);
-  doc.stroke(lidSide, OUTLINE, 1.1);
+  doc.stroke(lidSide, outline, 1.1);
 
   const lidTop = doc.path(
     `M${LX} ${LY} L${LX + DX} ${LY + DY} L${LX + LW + DX} ${LY + DY} L${LX + LW} ${LY} Z`,
@@ -359,7 +420,7 @@ function buildCrate(name, opts) {
     [LX, LY + DY],
     [LX + LW, LY],
   );
-  doc.stroke(lidTop, OUTLINE, 1.1);
+  doc.stroke(lidTop, outline, 1.1);
 
   for (const t of [0.26, 0.55, 0.84]) {
     const x = LX + t * LW;
@@ -372,7 +433,7 @@ function buildCrate(name, opts) {
 
   const lidFront = doc.rect(LX, LY, LW, LH, 2.4);
   doc.hgrad(lidFront, [light(wood[1], 0.34), light(wood[1], 0.12), dark(wood[1], 0.1)], LX, LX + LW, LY + LH / 2);
-  doc.stroke(lidFront, OUTLINE, 1.2);
+  doc.stroke(lidFront, outline, 1.2);
   const seam = doc.rect(LX + 1, LY + LH - 1.4, LW - 2, 1.4, 0.5);
   doc.solid(seam, dark(wood[2], 0.45));
   doc.opacity(seam, 55);
@@ -480,6 +541,11 @@ const CHERRY = ["#E8B79A", "#CE8F6C", "#A56645", "#74422A"];
 // gold straps + sparkles carry the premium read and the brown body still pops
 // on the gold card behind it.
 const GOLD_WOOD = ["#DBA76A", "#B57C45", "#8B5A2E", "#5F3B19"];
+// Premium FOOD crate (2026-12-04): black timber + gold straps/a gold apple, the
+// same read as the daily-login crate (assets/daily-crate), so every premium food
+// crate icon in the game matches.
+const BLACK_WOOD = ["#3A3A42", "#26262D", "#18181E", "#0D0D11"];
+const BLACK_OUTLINE = "#0A0A0D";
 
 const TOMATO = ["#FFB088", "#F06A43", "#B9381D"];
 const VIOLET = ["#D8B6FF", "#A66BE8", "#6E3CA6"];
@@ -507,10 +573,11 @@ buildCrate("crate-charm", {
 });
 
 buildCrate("crate-food-premium", {
-  wood: GOLD_WOOD,
+  wood: BLACK_WOOD,
   band: GOLD,
   bandEdge: GOLD_EDGE,
-  emblem: appleEmblem,
+  outline: BLACK_OUTLINE,
+  emblem: goldAppleEmblem,
   premium: true,
 });
 
@@ -519,5 +586,16 @@ buildCrate("crate-decor-premium", {
   band: GOLD,
   bandEdge: GOLD_EDGE,
   emblem: rollerEmblem,
+  premium: true,
+});
+
+const SUMMER_WOOD = ["#F6E0AE", "#E3C183", "#BE9657", "#8E6A38"];
+const OCEAN = ["#BFE9FF", "#59B6EC", "#1F7FBF"];
+
+buildCrate("crate-summer", {
+  wood: SUMMER_WOOD,
+  band: OCEAN,
+  bandEdge: "#0F5480",
+  emblem: watermelonEmblem,
   premium: true,
 });

@@ -5,6 +5,8 @@
 // Style: the same "3D toy" family as the UPGRADES tiles and the quest icons -
 // isometric top/side faces, volume gradients, a soft vector ground shadow and a
 // glossy highlight - so the crate sits next to the coin / blueprint icons.
+// 2026-12-04: black timber + gold straps/star, matching the premium food crate
+// and the daily-login crate.
 import { execFileSync } from "node:child_process";
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
@@ -19,8 +21,8 @@ mkdirSync(UPLOAD, { recursive: true });
 const GOLD  = ["#FFE79E", "#F7C255", "#D98B22", "#A65B0F"];
 const CREAM = ["#FFFFFF", "#FFF4DE", "#E6D3AC", "#C4A878"];
 const STEEL = ["#FFFFFF", "#D6DFE8", "#A7B4C2", "#7B8996"];
-const WOOD  = ["#DBA76A", "#B57C45", "#8B5A2E", "#5F3B19"];
-const OUTLINE = "#5A3417";
+const WOOD  = ["#3A3A42", "#26262D", "#18181E", "#0D0D11"];
+const OUTLINE = "#0A0A0D";
 
 const rgbCache = new Map();
 function parse(hex) {
