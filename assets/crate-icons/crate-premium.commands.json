@@ -75,15 +75,15 @@
     "stops": [
      {
       "offset": 0,
-      "color": "#18181E"
+      "color": "#8B5A2E"
      },
      {
       "offset": 0.5,
-      "color": "#18181E"
+      "color": "#8B5A2E"
      },
      {
       "offset": 1,
-      "color": "#0D0D11"
+      "color": "#5F3B19"
      }
     ],
     "start": [
@@ -124,7 +124,7 @@
    "ids": [
     "$4.id"
    ],
-   "color": "#0A0A0D"
+   "color": "#5A3417"
   }
  },
  {
@@ -148,15 +148,15 @@
     "stops": [
      {
       "offset": 0,
-      "color": "#5e5e64"
+      "color": "#c89e75"
      },
      {
       "offset": 0.5,
-      "color": "#26262D"
+      "color": "#B57C45"
      },
      {
       "offset": 1,
-      "color": "#272327"
+      "color": "#9f6c3b"
      }
     ],
     "start": [
@@ -197,7 +197,7 @@
    "ids": [
     "$9.id"
    ],
-   "color": "#0A0A0D"
+   "color": "#5A3417"
   }
  },
  {
@@ -213,7 +213,7 @@
    "ids": [
     "$14.id"
    ],
-   "color": "#0D0D11"
+   "color": "#5F3B19"
   }
  },
  {
@@ -248,7 +248,7 @@
    "ids": [
     "$18.id"
    ],
-   "color": "#0D0D11"
+   "color": "#5F3B19"
   }
  },
  {
@@ -286,7 +286,7 @@
    "ids": [
     "$22.id"
    ],
-   "color": "#0D0D11"
+   "color": "#5F3B19"
   }
  },
  {
@@ -324,7 +324,7 @@
    "ids": [
     "$26.id"
    ],
-   "color": "#9d9da1"
+   "color": "#dec4ab"
   }
  },
  {
@@ -362,7 +362,7 @@
    "ids": [
     "$30.id"
    ],
-   "color": "#0D0D11"
+   "color": "#5F3B19"
   }
  },
  {
@@ -400,7 +400,7 @@
    "ids": [
     "$34.id"
    ],
-   "color": "#9d9da1"
+   "color": "#dec4ab"
   }
  },
  {
@@ -443,15 +443,15 @@
     "stops": [
      {
       "offset": 0,
-      "color": "#424247"
+      "color": "#a07854"
      },
      {
       "offset": 0.5,
-      "color": "#18181E"
+      "color": "#8B5A2E"
      },
      {
       "offset": 1,
-      "color": "#1c171a"
+      "color": "#784c26"
      }
     ],
     "start": [
@@ -492,7 +492,7 @@
    "ids": [
     "$38.id"
    ],
-   "color": "#0A0A0D"
+   "color": "#5A3417"
   }
  },
  {
@@ -516,15 +516,15 @@
     "stops": [
      {
       "offset": 0,
-      "color": "#424247"
+      "color": "#a07854"
      },
      {
       "offset": 0.5,
-      "color": "#18181E"
+      "color": "#8B5A2E"
      },
      {
       "offset": 1,
-      "color": "#1c171a"
+      "color": "#784c26"
      }
     ],
     "start": [
@@ -565,7 +565,7 @@
    "ids": [
     "$43.id"
    ],
-   "color": "#0A0A0D"
+   "color": "#5A3417"
   }
  },
  {
@@ -586,11 +586,11 @@
     "stops": [
      {
       "offset": 0,
-      "color": "#18181E"
+      "color": "#8B5A2E"
      },
      {
       "offset": 1,
-      "color": "#0D0D11"
+      "color": "#5F3B19"
      }
     ],
     "start": [
@@ -631,7 +631,7 @@
    "ids": [
     "$48.id"
    ],
-   "color": "#0A0A0D"
+   "color": "#5A3417"
   }
  },
  {
@@ -652,15 +652,15 @@
     "stops": [
      {
       "offset": 0,
-      "color": "#9d9da1"
+      "color": "#edd3b5"
      },
      {
       "offset": 0.55,
-      "color": "#818185"
+      "color": "#d4b393"
      },
      {
       "offset": 1,
-      "color": "#26262D"
+      "color": "#B57C45"
      }
     ],
     "start": [
@@ -701,7 +701,7 @@
    "ids": [
     "$53.id"
    ],
-   "color": "#0A0A0D"
+   "color": "#5A3417"
   }
  },
  {
@@ -738,7 +738,7 @@
    "ids": [
     "$58.id"
    ],
-   "color": "#0D0D11"
+   "color": "#5F3B19"
   }
  },
  {
@@ -785,7 +785,7 @@
    "ids": [
     "$63.id"
    ],
-   "color": "#0D0D11"
+   "color": "#5F3B19"
   }
  },
  {
@@ -832,7 +832,7 @@
    "ids": [
     "$68.id"
    ],
-   "color": "#0D0D11"
+   "color": "#5F3B19"
   }
  },
  {
@@ -866,15 +866,15 @@
     "stops": [
      {
       "offset": 0,
-      "color": "#707074"
+      "color": "#cea984"
      },
      {
       "offset": 0.5,
-      "color": "#404046"
+      "color": "#be8c5b"
      },
      {
       "offset": 1,
-      "color": "#262429"
+      "color": "#a7723f"
      }
     ],
     "start": [
@@ -915,7 +915,7 @@
    "ids": [
     "$73.id"
    ],
-   "color": "#0A0A0D"
+   "color": "#5A3417"
   }
  },
  {
@@ -934,7 +934,7 @@
    "ids": [
     "$78.id"
    ],
-   "color": "#201714"
+   "color": "#5f3b1d"
   }
  },
  {
@@ -972,7 +972,7 @@
    "ids": [
     "$82.id"
    ],
-   "color": "#adadaf"
+   "color": "#e3cdb8"
   }
  },
  {
