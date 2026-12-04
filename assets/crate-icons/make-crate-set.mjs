@@ -208,17 +208,19 @@ function appleEmblem(d) {
   d.opacity(under, 28);
 }
 
-function rollerEmblem(d) {
+function rollerEmblem(d, gold = false) {
   const group = [];
+  const sleeveCols = gold ? ["#FFF3C4", "#F7C255", "#B9721A"] : ["#D6B5FF", "#A66BE8", "#6E3CA6"];
+  const sleeveEdge = gold ? "#6B3A0A" : "#4A2470";
   // paint sleeve: a long cylinder with a lit top edge
   const sleeve = d.rect(22.5, 26.2, 13, 5.4, 2.7);
-  d.hgrad(sleeve, ["#D6B5FF", "#A66BE8", "#6E3CA6"], 22.5, 35.5, 28.9);
-  d.stroke(sleeve, "#4A2470", 0.6);
+  d.hgrad(sleeve, sleeveCols, 22.5, 35.5, 28.9);
+  d.stroke(sleeve, sleeveEdge, 0.6);
   const cap = d.ellipse(35.5, 28.9, 1.2, 2.7);
-  d.vgrad(cap, ["#8E55C9", "#5C2F8E"], 35.5, 26.2, 31.6);
-  d.stroke(cap, "#3D1E60", 0.5);
+  d.vgrad(cap, gold ? ["#FFE79E", "#8F5615"] : ["#8E55C9", "#5C2F8E"], 35.5, 26.2, 31.6);
+  d.stroke(cap, gold ? "#6B3A0A" : "#3D1E60", 0.5);
   const shine = d.rect(23.7, 27.1, 9.4, 1.0, 0.5);
-  d.solid(shine, "#F2E4FF");
+  d.solid(shine, gold ? "#FFF6D2" : "#F2E4FF");
   d.opacity(shine, 60);
   // frame: dark under-stroke then the steel wire on top, a clear L
   const frameDark = d.line("M35.6 28.9 L39.6 28.9 L39.6 35.4");
@@ -227,14 +229,14 @@ function rollerEmblem(d) {
   const frame = d.line("M35.6 28.9 L39.4 28.9 L39.4 35.2");
   d.add("stroke.set", { ids: [frame], weight: 1.0, cap: "round", join: "round", align: "center" });
   d.add("paint.setStroke", { ids: [frame], color: "#D3DCE4" });
-  // wooden grip below the frame, ending just above the band
+  // grip below the frame, ending just above the band
   const handle = d.rect(37.9, 34.2, 3.2, 5.6, 1.6);
-  d.hgrad(handle, ["#D9A76C", "#B57C45", "#8B5A2E"], 37.9, 41.1, 37);
-  d.stroke(handle, "#5F3B19", 0.6);
+  d.hgrad(handle, gold ? ["#FFF3C4", "#D98B22", "#A65B0F"] : ["#D9A76C", "#B57C45", "#8B5A2E"], 37.9, 41.1, 37);
+  d.stroke(handle, gold ? "#6B3A0A" : "#5F3B19", 0.6);
   // wet paint drip under the sleeve
   const drip = d.path("M25.2 32.8 C26.6 34.4 26.4 35.6 25.2 36.4 C24 35.6 23.8 34.4 25.2 32.8 Z");
-  d.vgrad(drip, ["#C79BFF", "#8A50CC"], 25.2, 32.8, 36.4);
-  d.stroke(drip, "#4A2470", 0.45);
+  d.vgrad(drip, gold ? ["#FFE79E", "#D98B22"] : ["#C79BFF", "#8A50CC"], 25.2, 32.8, 36.4);
+  d.stroke(drip, gold ? "#8F5615" : "#4A2470", 0.45);
 
   group.push(sleeve, cap, shine, frameDark, frame, handle, drip);
   // tilt the whole roller so it reads as a tool, not a dumbbell
@@ -537,13 +539,9 @@ function buildCrate(name, opts) {
 const HONEY = ["#E7B878", "#C78F51", "#9C6635", "#6B4220"];
 const BIRCH = ["#F0DFC2", "#D8BE99", "#B3946C", "#7E6244"];
 const CHERRY = ["#E8B79A", "#CE8F6C", "#A56645", "#74422A"];
-// Premium keeps the brown timber of crate-premium (the Starter Pack tile): the
-// gold straps + sparkles carry the premium read and the brown body still pops
-// on the gold card behind it.
-const GOLD_WOOD = ["#DBA76A", "#B57C45", "#8B5A2E", "#5F3B19"];
-// Premium FOOD crate (2026-12-04): black timber + gold straps/a gold apple, the
-// same read as the daily-login crate (assets/daily-crate), so every premium food
-// crate icon in the game matches.
+// Premium FOOD and DECOR crate (2026-12-04): black timber + gold straps, the
+// same read as the daily-login crate (assets/daily-crate), so every premium
+// crate icon in the game matches. The decor emblem's roller is gold too.
 const BLACK_WOOD = ["#3A3A42", "#26262D", "#18181E", "#0D0D11"];
 const BLACK_OUTLINE = "#0A0A0D";
 
@@ -582,10 +580,11 @@ buildCrate("crate-food-premium", {
 });
 
 buildCrate("crate-decor-premium", {
-  wood: GOLD_WOOD,
+  wood: BLACK_WOOD,
   band: GOLD,
   bandEdge: GOLD_EDGE,
-  emblem: rollerEmblem,
+  outline: BLACK_OUTLINE,
+  emblem: (d) => rollerEmblem(d, true),
   premium: true,
 });
 
