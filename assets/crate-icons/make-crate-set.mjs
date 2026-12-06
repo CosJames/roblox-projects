@@ -347,6 +347,69 @@ function goldAppleEmblem(d) {
   d.opacity(under, 28);
 }
 
+// Red shopping basket for the food crates (user request 2026-12-05): replaces
+// the apple stamp on the normal / premium / rarity food crates. Same read at
+// 64 px: a red tapered basket, lighter rim, arched handle and a weave grid.
+function basketEmblem(d) {
+  const handle = d.line("M24.6 29.2 C24.8 22.6 27.4 19.6 32 19.6 C36.6 19.6 39.2 22.6 39.4 29.2");
+  d.add("stroke.set", { ids: [handle], weight: 2.4, cap: "round", join: "round", align: "center" });
+  d.add("paint.setStroke", { ids: [handle], color: "#A02518" });
+  const handleHi = d.line("M24.9 29.0 C25.1 23.2 27.6 20.4 32 20.4 C36.4 20.4 38.9 23.2 39.1 29.0");
+  d.add("stroke.set", { ids: [handleHi], weight: 0.9, cap: "round", join: "round", align: "center" });
+  d.add("paint.setStroke", { ids: [handleHi], color: "#FF8A7A" });
+
+  const body = d.path(
+    "M21.8 28.8 L42.2 28.8 L39.3 41.2 C39 42.4 38 43 36.8 43 L27.2 43 C26 43 25 42.4 24.7 41.2 Z",
+  );
+  d.vgrad(body, ["#FF9A8A", "#E24A3A", "#B92F1C"], 32, 28.8, 43);
+  d.stroke(body, "#7E1E12", 0.8);
+
+  const rim = d.rect(21.0, 27.8, 22.0, 2.8, 1.4);
+  d.hgrad(rim, ["#FFC0B4", "#FF8A7A", "#D94532"], 21, 43, 29.2);
+  d.stroke(rim, "#7E1E12", 0.65);
+
+  for (const x of [27.2, 32, 36.8]) {
+    const slat = d.line(`M${x} 31.4 L${x - 0.6} 41.2`);
+    d.add("stroke.set", { ids: [slat], weight: 0.8, cap: "round", join: "round", align: "center" });
+    d.add("paint.setStroke", { ids: [slat], color: "#8E2418" });
+    d.opacity(slat, 65);
+  }
+  for (const y of [34.2, 37.4]) {
+    const weave = d.line(`M23.4 ${y} L40.6 ${y}`);
+    d.add("stroke.set", { ids: [weave], weight: 0.7, cap: "round", join: "round", align: "center" });
+    d.add("paint.setStroke", { ids: [weave], color: "#8E2418" });
+    d.opacity(weave, 60);
+  }
+  d.spec(27.2, 29.0, 2.4, 0.9, 0.6);
+}
+
+// Gold coin for the currency crate (user request 2026-12-05): a stamped coin
+// face on the front panel, with a second coin rim peeking below so it reads as
+// a small stack at 64 px.
+function coinEmblem(d) {
+  const under = d.ellipse(32, 39.7, 6.2, 1.3);
+  d.solid(under, "#6B3A0A");
+  d.opacity(under, 30);
+
+  const below = d.ellipse(32, 37.7, 6.2, 1.9);
+  d.vgrad(below, ["#FFE79E", "#E0A62E", "#9A6614"], 32, 35.7, 39.6);
+  d.stroke(below, "#6B3A0A", 0.5);
+
+  const face = d.ellipse(32, 32.6, 5.8, 5.8);
+  d.vgrad(face, ["#FFF6D2", "#FFD45E", "#B87A16"], 32, 26.8, 38.4);
+  d.stroke(face, "#6B3A0A", 0.7);
+
+  const ring = d.ellipse(32, 32.6, 4.0, 4.0);
+  d.stroke(ring, "#C98A22", 0.7);
+  d.opacity(ring, 85);
+
+  const star = d.star(32, 32.6, 2.3, 1.0, 5, -90);
+  d.solid(star, "#A9711A");
+  d.stroke(star, "#6B3A0A", 0.4);
+
+  d.spec(29.8, 30.2, 1.4, 1.0, 0.8);
+}
+
 // --------------------------------------------------------------- crate ----
 function buildCrate(name, opts) {
   const doc = new Doc(name);
@@ -553,7 +616,7 @@ buildCrate("crate-food", {
   wood: HONEY,
   band: TOMATO,
   bandEdge: "#7E2412",
-  emblem: appleEmblem,
+  emblem: basketEmblem,
 });
 
 buildCrate("crate-decor", {
@@ -575,7 +638,7 @@ buildCrate("crate-food-premium", {
   band: GOLD,
   bandEdge: GOLD_EDGE,
   outline: BLACK_OUTLINE,
-  emblem: goldAppleEmblem,
+  emblem: basketEmblem,
   premium: true,
 });
 
@@ -596,5 +659,60 @@ buildCrate("crate-summer", {
   band: OCEAN,
   bandEdge: "#0F5480",
   emblem: watermelonEmblem,
+  premium: true,
+});
+
+// Currency crate (user request 2026-12-05): honey timber + gold band + a gold
+// coin stamp, so the icon reads as the currency/coin crate in the CRATES tab.
+buildCrate("crate-currency", {
+  wood: HONEY,
+  band: GOLD,
+  bandEdge: GOLD_EDGE,
+  emblem: coinEmblem,
+});
+
+// Rarity crates (user request 2026-12-05): a full-colour crate per tier so the
+// 2D icon reads green / blue / gold, matching the 3D rarity variants.
+const GREEN_WOOD = ["#B7E9AE", "#7FD184", "#4FA65B", "#2F6F3A"];
+const GREEN_BAND = ["#D7F7CE", "#8FE39A", "#4FA65B"];
+const BLUE_WOOD = ["#B7D6FF", "#7FAEF0", "#4A7DC8", "#2A4F86"];
+const BLUE_BAND = ["#D6E8FF", "#93BEFF", "#4A7DC8"];
+const GOLD_WOOD = ["#FFE9A8", "#F2C65A", "#C98F1F", "#8A5C12"];
+const GOLD_BAND = ["#FFF3C4", "#F7C255", "#C98A22"];
+// Legendary reads gold + orange (user request 2026-12-07): keep the gold timber
+// and swap the band/straps to a warm orange so it is distinct from the gold
+// premium food crate.
+const ORANGE_BAND = ["#FFD2A0", "#FF9A3C", "#D96A14"];
+// Common tier (user request 2026-12-07): light-gray crate for the normal Food
+// Crate, which now pays 100% Common foods.
+const GRAY_WOOD = ["#EFF1F4", "#D7DBE1", "#B6BCC5", "#8D949E"];
+const GRAY_BAND = ["#F7F8FA", "#DDE1E7", "#B8BEC7"];
+
+buildCrate("crate-common", {
+  wood: GRAY_WOOD,
+  band: GRAY_BAND,
+  bandEdge: "#6E747C",
+  emblem: basketEmblem,
+});
+
+buildCrate("crate-uncommon", {
+  wood: GREEN_WOOD,
+  band: GREEN_BAND,
+  bandEdge: "#2F6F3A",
+  emblem: basketEmblem,
+});
+
+buildCrate("crate-rare", {
+  wood: BLUE_WOOD,
+  band: BLUE_BAND,
+  bandEdge: "#2A4F86",
+  emblem: basketEmblem,
+});
+
+buildCrate("crate-legendary", {
+  wood: GOLD_WOOD,
+  band: ORANGE_BAND,
+  bandEdge: "#8A3F08",
+  emblem: basketEmblem,
   premium: true,
 });
